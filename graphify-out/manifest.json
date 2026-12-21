@@ -1,0 +1,1752 @@
+{
+  ".claude/settings.local.json": {
+    "mtime": 1787006948.3299792,
+    "ast_hash": "a6ea903c0ae080b42b582a0330b9905d",
+    "semantic_hash": "a6ea903c0ae080b42b582a0330b9905d"
+  },
+  "android/app/build.gradle.kts": {
+    "mtime": 1790629473.5011704,
+    "ast_hash": "68dc90cffa6f9fd082bd845f01dd8a04",
+    "semantic_hash": "68dc90cffa6f9fd082bd845f01dd8a04"
+  },
+  "android/app/src/main/kotlin/com/sword/swordforge/BluetoothShareService.kt": {
+    "mtime": 1790629996.9990845,
+    "ast_hash": "f940c95a78617167b7ac4d858f55c196",
+    "semantic_hash": "f940c95a78617167b7ac4d858f55c196"
+  },
+  "android/app/src/main/kotlin/com/sword/swordforge/MainActivity.kt": {
+    "mtime": 1790629997.0665104,
+    "ast_hash": "a40e95588e08321da021a8e6c4f77971",
+    "semantic_hash": "a40e95588e08321da021a8e6c4f77971"
+  },
+  "android/app/src/main/kotlin/com/sword/swordforge/SafBridge.kt": {
+    "mtime": 1790629997.0245106,
+    "ast_hash": "8ccf1dc9aa0802616b82af559cf8c2c9",
+    "semantic_hash": "8ccf1dc9aa0802616b82af559cf8c2c9"
+  },
+  "android/app/src/main/kotlin/com/sword/swordforge/SwordFmWidgetProvider.kt": {
+    "mtime": 1790629997.0457885,
+    "ast_hash": "2de2ecfad595c41b58b33ec929834010",
+    "semantic_hash": "2de2ecfad595c41b58b33ec929834010"
+  },
+  "android/app/src/main/kotlin/com/sword/swordforge/VideoActionReceiver.kt": {
+    "mtime": 1790629997.037266,
+    "ast_hash": "5e91d41586f77821a5f01520658806e1",
+    "semantic_hash": "5e91d41586f77821a5f01520658806e1"
+  },
+  "android/app/src/main/kotlin/com/sword/swordforge/VideoForegroundService.kt": {
+    "mtime": 1790629997.0559223,
+    "ast_hash": "3f8e50d45a188397bc5697a9796817e9",
+    "semantic_hash": "3f8e50d45a188397bc5697a9796817e9"
+  },
+  "android/app/src/test/java/com/sword/swordforge/LifecycleAdversarialHarness.java": {
+    "mtime": 1790629996.9525108,
+    "ast_hash": "1048126ed5f14040aa3b34978cd34603",
+    "semantic_hash": "1048126ed5f14040aa3b34978cd34603"
+  },
+  "android/app/src/test/java/com/sword/swordforge/Sha256AdversarialHarness.java": {
+    "mtime": 1790629996.9705107,
+    "ast_hash": "006b8d49fa4fa792b94d809f509c6af0",
+    "semantic_hash": "006b8d49fa4fa792b94d809f509c6af0"
+  },
+  "android/build.gradle.kts": {
+    "mtime": 1790657848.4839313,
+    "ast_hash": "46b9d7ad1c3964281d7b26722b95ac61",
+    "semantic_hash": "46b9d7ad1c3964281d7b26722b95ac61"
+  },
+  "android/settings.gradle.kts": {
+    "mtime": 1788374906.0345724,
+    "ast_hash": "d561abf1d92296c31a3869fce70f6da2",
+    "semantic_hash": "d561abf1d92296c31a3869fce70f6da2"
+  },
+  "android/test_ndk.gradle": {
+    "mtime": 1790630048.485272,
+    "ast_hash": "a371af92322c77ecda2372b690c2cae8",
+    "semantic_hash": "a371af92322c77ecda2372b690c2cae8"
+  },
+  "assets/js/xlsx.full.min.js": {
+    "mtime": 1789198843.3489985,
+    "ast_hash": "6b3130af1ceadf07caa0ec08af7addff",
+    "semantic_hash": "6b3130af1ceadf07caa0ec08af7addff"
+  },
+  "assets/tessdata_config.json": {
+    "mtime": 1790618773.4416583,
+    "ast_hash": "175839b3d961208f53e427bd47f84b58",
+    "semantic_hash": "175839b3d961208f53e427bd47f84b58"
+  },
+  "fix_bottom_nav.sh": {
+    "mtime": 1790306662.932241,
+    "ast_hash": "8e62e272c31b5dfae8903b85f16ded67",
+    "semantic_hash": "8e62e272c31b5dfae8903b85f16ded67"
+  },
+  "fix_manifest.py": {
+    "mtime": 1790541352.178642,
+    "ast_hash": "7ac6d4c653b0e156373826631acfb0b5",
+    "semantic_hash": "7ac6d4c653b0e156373826631acfb0b5"
+  },
+  "fix_packages.sh": {
+    "mtime": 1790629996.9055111,
+    "ast_hash": "fa84264c0fec556fb26f95e4916fe02e",
+    "semantic_hash": "fa84264c0fec556fb26f95e4916fe02e"
+  },
+  "fix_toast.py": {
+    "mtime": 1790584939.260992,
+    "ast_hash": "0f1fc3d6af19308b8ca7b506cc0f0b9d",
+    "semantic_hash": "0f1fc3d6af19308b8ca7b506cc0f0b9d"
+  },
+  "lib/main.dart": {
+    "mtime": 1790667666.4527829,
+    "ast_hash": "5504df750d2e7f2f4b499b5096e7af1c",
+    "semantic_hash": "5504df750d2e7f2f4b499b5096e7af1c"
+  },
+  "lib/screens/archive_browser_screen.dart": {
+    "mtime": 1790629145.9178755,
+    "ast_hash": "14c189334f01412588d64a6ec6a52b18",
+    "semantic_hash": "14c189334f01412588d64a6ec6a52b18"
+  },
+  "lib/screens/auth_screen.dart": {
+    "mtime": 1790629145.8920403,
+    "ast_hash": "2a5f8b5d6ffb16f1826b896b2ddf4d65",
+    "semantic_hash": "2a5f8b5d6ffb16f1826b896b2ddf4d65"
+  },
+  "lib/screens/bluetooth_screen.dart": {
+    "mtime": 1790629145.8879056,
+    "ast_hash": "635148bf1fa3dfc172a4eaddf367d867",
+    "semantic_hash": "635148bf1fa3dfc172a4eaddf367d867"
+  },
+  "lib/screens/cast_screen.dart": {
+    "mtime": 1790629145.896149,
+    "ast_hash": "8758d9ed6215bfca91537e07b6212951",
+    "semantic_hash": "8758d9ed6215bfca91537e07b6212951"
+  },
+  "lib/screens/cbz_reader_screen.dart": {
+    "mtime": 1790629145.9321647,
+    "ast_hash": "00e04db43bc4725df3decfc46e80f73d",
+    "semantic_hash": "00e04db43bc4725df3decfc46e80f73d"
+  },
+  "lib/screens/cloud_browser_screen.dart": {
+    "mtime": 1790629145.9042797,
+    "ast_hash": "a4a63ed8bde8336290719031f8ba0bf3",
+    "semantic_hash": "a4a63ed8bde8336290719031f8ba0bf3"
+  },
+  "lib/screens/document_scanner_screen.dart": {
+    "mtime": 1790629145.9240193,
+    "ast_hash": "74231a06f499c5fb7e381e7553e3d0c4",
+    "semantic_hash": "74231a06f499c5fb7e381e7553e3d0c4"
+  },
+  "lib/screens/docx_reader_screen.dart": {
+    "mtime": 1790629145.927801,
+    "ast_hash": "8573856553982faf9cc086cd35732f54",
+    "semantic_hash": "8573856553982faf9cc086cd35732f54"
+  },
+  "lib/screens/duplicates_screen.dart": {
+    "mtime": 1790629145.930208,
+    "ast_hash": "385dfc623db37163f15c6e1e3223a5c8",
+    "semantic_hash": "385dfc623db37163f15c6e1e3223a5c8"
+  },
+  "lib/screens/earn_points_screen.dart": {
+    "mtime": 1790629145.9192328,
+    "ast_hash": "6b0e9295decdb200e674289c51cf1ac5",
+    "semantic_hash": "6b0e9295decdb200e674289c51cf1ac5"
+  },
+  "lib/screens/epub_reader_screen.dart": {
+    "mtime": 1790629145.8806648,
+    "ast_hash": "3de030022cde134b8fa955f56857f219",
+    "semantic_hash": "3de030022cde134b8fa955f56857f219"
+  },
+  "lib/screens/file_picker_screen.dart": {
+    "mtime": 1790629145.8865316,
+    "ast_hash": "4cf48aac550851a26ab56999929977fc",
+    "semantic_hash": "4cf48aac550851a26ab56999929977fc"
+  },
+  "lib/screens/folder_graph_screen.dart": {
+    "mtime": 1790629145.8991864,
+    "ast_hash": "cbcbd53910227b83deb2b4c654d23953",
+    "semantic_hash": "cbcbd53910227b83deb2b4c654d23953"
+  },
+  "lib/screens/help_screen.dart": {
+    "mtime": 1790629145.9442327,
+    "ast_hash": "9784ca1ab9ab989e444638dacdde65b6",
+    "semantic_hash": "9784ca1ab9ab989e444638dacdde65b6"
+  },
+  "lib/screens/image_viewer_screen.dart": {
+    "mtime": 1790636147.2535233,
+    "ast_hash": "76ee326aa8425df17175071b50f1cda7",
+    "semantic_hash": "76ee326aa8425df17175071b50f1cda7"
+  },
+  "lib/screens/lan_screen.dart": {
+    "mtime": 1790629145.8822072,
+    "ast_hash": "7f003f006830719246aabea5b142e670",
+    "semantic_hash": "7f003f006830719246aabea5b142e670"
+  },
+  "lib/screens/music_player_screen.dart": {
+    "mtime": 1790629145.925233,
+    "ast_hash": "d5f4d97b6b620f96189924c8b93e1781",
+    "semantic_hash": "d5f4d97b6b620f96189924c8b93e1781"
+  },
+  "lib/screens/network_screen.dart": {
+    "mtime": 1790629145.883233,
+    "ast_hash": "d16c3f7e5106456eba67a96e56b13553",
+    "semantic_hash": "d16c3f7e5106456eba67a96e56b13553"
+  },
+  "lib/screens/notepad_screen.dart": {
+    "mtime": 1790629145.9422328,
+    "ast_hash": "c1e6b2fcea43f2c75c77b5138d569e4f",
+    "semantic_hash": "c1e6b2fcea43f2c75c77b5138d569e4f"
+  },
+  "lib/screens/pdf_merge_split_screen.dart": {
+    "mtime": 1790629145.9387066,
+    "ast_hash": "99623b2268dd2fb2c10f6d6906150c88",
+    "semantic_hash": "99623b2268dd2fb2c10f6d6906150c88"
+  },
+  "lib/screens/pdf_reader_screen.dart": {
+    "mtime": 1790629145.9162328,
+    "ast_hash": "af960d20f09eaa3480836a898560b193",
+    "semantic_hash": "af960d20f09eaa3480836a898560b193"
+  },
+  "lib/screens/pptx_viewer_screen.dart": {
+    "mtime": 1790629145.9267545,
+    "ast_hash": "5e42b398bfc5b33009ed4d63824ca1af",
+    "semantic_hash": "5e42b398bfc5b33009ed4d63824ca1af"
+  },
+  "lib/screens/privacy_policy_screen.dart": {
+    "mtime": 1790629145.931233,
+    "ast_hash": "773ef413f8f21e1720d29afae6873b7c",
+    "semantic_hash": "773ef413f8f21e1720d29afae6873b7c"
+  },
+  "lib/screens/qr_scanner_screen.dart": {
+    "mtime": 1790629145.894233,
+    "ast_hash": "097ef09ad612e0b54ec11b0369be8c31",
+    "semantic_hash": "097ef09ad612e0b54ec11b0369be8c31"
+  },
+  "lib/screens/recent_files_screen.dart": {
+    "mtime": 1790636147.2535233,
+    "ast_hash": "ce5762adbae2bd4bddfc389a2f454753",
+    "semantic_hash": "ce5762adbae2bd4bddfc389a2f454753"
+  },
+  "lib/screens/saf_browser_screen.dart": {
+    "mtime": 1790636147.2545233,
+    "ast_hash": "a627c3730cdf760fdd742ede666ae39b",
+    "semantic_hash": "a627c3730cdf760fdd742ede666ae39b"
+  },
+  "lib/screens/search_screen.dart": {
+    "mtime": 1790629145.8982332,
+    "ast_hash": "d902d481233ec76dd294387c64447915",
+    "semantic_hash": "d902d481233ec76dd294387c64447915"
+  },
+  "lib/screens/settings_screen.dart": {
+    "mtime": 1790629145.910848,
+    "ast_hash": "ef7e63eb12d8e44208f9acc486dddd2f",
+    "semantic_hash": "ef7e63eb12d8e44208f9acc486dddd2f"
+  },
+  "lib/screens/spreadsheet_viewer_screen.dart": {
+    "mtime": 1790629145.908233,
+    "ast_hash": "e3e2772fcbc48ab6762199929a844432",
+    "semantic_hash": "e3e2772fcbc48ab6762199929a844432"
+  },
+  "lib/screens/storage_analysis_screen.dart": {
+    "mtime": 1790629145.9212656,
+    "ast_hash": "b0f36815f669f68247dcbbdb2fd5bc60",
+    "semantic_hash": "b0f36815f669f68247dcbbdb2fd5bc60"
+  },
+  "lib/screens/text_reader_screen.dart": {
+    "mtime": 1790629145.9070444,
+    "ast_hash": "8556b3f2a0591078ab70d2c6b345e524",
+    "semantic_hash": "8556b3f2a0591078ab70d2c6b345e524"
+  },
+  "lib/screens/tools_screen.dart": {
+    "mtime": 1790629145.9432328,
+    "ast_hash": "eba256d59935fc6e2459ead9f277a93d",
+    "semantic_hash": "eba256d59935fc6e2459ead9f277a93d"
+  },
+  "lib/screens/trash_screen.dart": {
+    "mtime": 1790629145.9328802,
+    "ast_hash": "de4cca07c0aeca39f4457e7561dd1ae7",
+    "semantic_hash": "de4cca07c0aeca39f4457e7561dd1ae7"
+  },
+  "lib/screens/unified_network_screen.dart": {
+    "mtime": 1790629145.9361055,
+    "ast_hash": "d5fc9e27b70d9d6ccdc2e4559cf1e386",
+    "semantic_hash": "d5fc9e27b70d9d6ccdc2e4559cf1e386"
+  },
+  "lib/screens/video_player_screen.dart": {
+    "mtime": 1790629145.9372327,
+    "ast_hash": "a0b1cbdab00ea1d6cabe4f71a8e20561",
+    "semantic_hash": "a0b1cbdab00ea1d6cabe4f71a8e20561"
+  },
+  "lib/services/ad_manager.dart": {
+    "mtime": 1790629145.8197873,
+    "ast_hash": "79796994d9cffb22b5b02b0974052562",
+    "semantic_hash": "79796994d9cffb22b5b02b0974052562"
+  },
+  "lib/services/archive_service.dart": {
+    "mtime": 1790629145.841975,
+    "ast_hash": "7269599f32a34db340c1da5dfdc71b46",
+    "semantic_hash": "7269599f32a34db340c1da5dfdc71b46"
+  },
+  "lib/services/audio_handler.dart": {
+    "mtime": 1790629145.8442335,
+    "ast_hash": "ec4ddca5343b66cb708f48ee06030a6c",
+    "semantic_hash": "ec4ddca5343b66cb708f48ee06030a6c"
+  },
+  "lib/services/auth_service.dart": {
+    "mtime": 1790677614.868967,
+    "ast_hash": "230f48a517a653aeec712e81bc2b02e5",
+    "semantic_hash": "230f48a517a653aeec712e81bc2b02e5"
+  },
+  "lib/services/bluetooth_share_service.dart": {
+    "mtime": 1790629145.8020768,
+    "ast_hash": "f113c7898e85ad2fc5ede423f214bf08",
+    "semantic_hash": "f113c7898e85ad2fc5ede423f214bf08"
+  },
+  "lib/services/bookmarks_service.dart": {
+    "mtime": 1790629145.8725016,
+    "ast_hash": "1cd598693a713e8f4297bd140b805989",
+    "semantic_hash": "1cd598693a713e8f4297bd140b805989"
+  },
+  "lib/services/bt_permissions.dart": {
+    "mtime": 1790629145.8147886,
+    "ast_hash": "75a6ddcf5f3fdb6b773720e2455c566c",
+    "semantic_hash": "75a6ddcf5f3fdb6b773720e2455c566c"
+  },
+  "lib/services/device_service.dart": {
+    "mtime": 1790629145.794885,
+    "ast_hash": "1e03c1fd70607b65e2349a7ad603d4d4",
+    "semantic_hash": "1e03c1fd70607b65e2349a7ad603d4d4"
+  },
+  "lib/services/dlna_cast_service.dart": {
+    "mtime": 1790629145.7997532,
+    "ast_hash": "c01d5ade7ad4ffdf40ae6df25eae5b44",
+    "semantic_hash": "c01d5ade7ad4ffdf40ae6df25eae5b44"
+  },
+  "lib/services/doc_converter.dart": {
+    "mtime": 1790629145.8283043,
+    "ast_hash": "a4b7c77dc490253095121901967c230e",
+    "semantic_hash": "a4b7c77dc490253095121901967c230e"
+  },
+  "lib/services/docx_reader.dart": {
+    "mtime": 1790629145.8072338,
+    "ast_hash": "fcb550108a8aa8582fba21984731f9d1",
+    "semantic_hash": "fcb550108a8aa8582fba21984731f9d1"
+  },
+  "lib/services/donation_service.dart": {
+    "mtime": 1790629145.8497734,
+    "ast_hash": "1d1c6000425f9f7a4eba0142e6b8e160",
+    "semantic_hash": "1d1c6000425f9f7a4eba0142e6b8e160"
+  },
+  "lib/services/dropbox_service.dart": {
+    "mtime": 1790629145.870268,
+    "ast_hash": "30bc78ff4e471c49451f119b5b928bae",
+    "semantic_hash": "30bc78ff4e471c49451f119b5b928bae"
+  },
+  "lib/services/entitlement_service.dart": {
+    "mtime": 1790629145.8205764,
+    "ast_hash": "f8b9c4f9955d0477567b850948faa88d",
+    "semantic_hash": "f8b9c4f9955d0477567b850948faa88d"
+  },
+  "lib/services/file_open_router.dart": {
+    "mtime": 1790629145.8128688,
+    "ast_hash": "492c3bc25684e1d6c754f69790e00b2b",
+    "semantic_hash": "492c3bc25684e1d6c754f69790e00b2b"
+  },
+  "lib/services/ftp_server_service.dart": {
+    "mtime": 1790629145.8212335,
+    "ast_hash": "6abcb7873b8ac7009662829d8a35a0fc",
+    "semantic_hash": "6abcb7873b8ac7009662829d8a35a0fc"
+  },
+  "lib/services/google_drive_service.dart": {
+    "mtime": 1790629145.8688974,
+    "ast_hash": "a6258a162d968ce1c2818f64c1d93915",
+    "semantic_hash": "a6258a162d968ce1c2818f64c1d93915"
+  },
+  "lib/services/google_office_pdf_service.dart": {
+    "mtime": 1790629145.836956,
+    "ast_hash": "d67d94df769f7fdc99d2ab3d98261ca0",
+    "semantic_hash": "d67d94df769f7fdc99d2ab3d98261ca0"
+  },
+  "lib/services/installer_service.dart": {
+    "mtime": 1790629145.825637,
+    "ast_hash": "029c0671f2dee2bb75627ed646d2309b",
+    "semantic_hash": "029c0671f2dee2bb75627ed646d2309b"
+  },
+  "lib/services/network_service.dart": {
+    "mtime": 1790629145.809286,
+    "ast_hash": "916881c6dab8081dfb2569df0763666f",
+    "semantic_hash": "916881c6dab8081dfb2569df0763666f"
+  },
+  "lib/services/ocr_service.dart": {
+    "mtime": 1790629145.8348262,
+    "ast_hash": "98770e4b012e523f6986ecc8a3cd1f84",
+    "semantic_hash": "98770e4b012e523f6986ecc8a3cd1f84"
+  },
+  "lib/services/open_with_service.dart": {
+    "mtime": 1790629145.7987409,
+    "ast_hash": "57155a7acb9a96f3e5547baeecd2fc97",
+    "semantic_hash": "57155a7acb9a96f3e5547baeecd2fc97"
+  },
+  "lib/services/opendrive_service.dart": {
+    "mtime": 1790629145.8465767,
+    "ast_hash": "089a3b50f3f04a9ae0446f5bacdbc3c0",
+    "semantic_hash": "089a3b50f3f04a9ae0446f5bacdbc3c0"
+  },
+  "lib/services/pdf_engine.dart": {
+    "mtime": 1790629145.838784,
+    "ast_hash": "c1739ee7b50e6afa109232e4a7024887",
+    "semantic_hash": "c1739ee7b50e6afa109232e4a7024887"
+  },
+  "lib/services/playback_resume_policy.dart": {
+    "mtime": 1790629145.8328114,
+    "ast_hash": "78f3e80aa6f794214838034aa6470b8d",
+    "semantic_hash": "78f3e80aa6f794214838034aa6470b8d"
+  },
+  "lib/services/playback_resume_store.dart": {
+    "mtime": 1790629145.8240843,
+    "ast_hash": "d17ace8b0579b30b35cc2fe578696e88",
+    "semantic_hash": "d17ace8b0579b30b35cc2fe578696e88"
+  },
+  "lib/services/points_service.dart": {
+    "mtime": 1790629145.8189266,
+    "ast_hash": "e6cad76ec69aa577a2662c5a78fbc407",
+    "semantic_hash": "e6cad76ec69aa577a2662c5a78fbc407"
+  },
+  "lib/services/pptx_reader.dart": {
+    "mtime": 1790629145.7967248,
+    "ast_hash": "cf5d33ac60b7fdcf6785f212d2f781ec",
+    "semantic_hash": "cf5d33ac60b7fdcf6785f212d2f781ec"
+  },
+  "lib/services/saf_service.dart": {
+    "mtime": 1790629145.8139296,
+    "ast_hash": "c590e9093765d6412aa6c8be31662a99",
+    "semantic_hash": "c590e9093765d6412aa6c8be31662a99"
+  },
+  "lib/services/search_service.dart": {
+    "mtime": 1790629145.850816,
+    "ast_hash": "f513c25f3cb9f190a585219f409845ad",
+    "semantic_hash": "f513c25f3cb9f190a585219f409845ad"
+  },
+  "lib/services/share_service.dart": {
+    "mtime": 1790629145.8618355,
+    "ast_hash": "ac4a72ecf909b606ba3a48e459b1bba5",
+    "semantic_hash": "ac4a72ecf909b606ba3a48e459b1bba5"
+  },
+  "lib/services/spreadsheet_html_builder.dart": {
+    "mtime": 1790629145.862894,
+    "ast_hash": "870351ec4896f5cf6205d14245414040",
+    "semantic_hash": "870351ec4896f5cf6205d14245414040"
+  },
+  "lib/services/tls_cert_service.dart": {
+    "mtime": 1790629145.8030124,
+    "ast_hash": "9020ca7e9804fdf7b5dab3b11d679249",
+    "semantic_hash": "9020ca7e9804fdf7b5dab3b11d679249"
+  },
+  "lib/services/web_share_server.dart": {
+    "mtime": 1790629145.876261,
+    "ast_hash": "53860fcb2166573ea328ca265a688825",
+    "semantic_hash": "53860fcb2166573ea328ca265a688825"
+  },
+  "lib/services/widget_service.dart": {
+    "mtime": 1790629145.8780606,
+    "ast_hash": "113bf6bdc39f2d4fee3b925c4dd1699d",
+    "semantic_hash": "113bf6bdc39f2d4fee3b925c4dd1699d"
+  },
+  "lib/theme/app_colors.dart": {
+    "mtime": 1790629145.8797603,
+    "ast_hash": "af4ef863e2ba020ab509914f889683ab",
+    "semantic_hash": "af4ef863e2ba020ab509914f889683ab"
+  },
+  "lib/theme/theme.dart": {
+    "mtime": 1790629145.8791513,
+    "ast_hash": "69217ba81ee4b9368c7778225ecabce0",
+    "semantic_hash": "69217ba81ee4b9368c7778225ecabce0"
+  },
+  "lib/utils/app_paths.dart": {
+    "mtime": 1790629146.0043235,
+    "ast_hash": "8218f0e53e3c2c4bc950fc1c6718f025",
+    "semantic_hash": "8218f0e53e3c2c4bc950fc1c6718f025"
+  },
+  "lib/utils/constants.dart": {
+    "mtime": 1790629145.9997332,
+    "ast_hash": "110823c0b2e56c927161c4ef8e33cdb5",
+    "semantic_hash": "110823c0b2e56c927161c4ef8e33cdb5"
+  },
+  "lib/utils/file_utils.dart": {
+    "mtime": 1790629146.0013282,
+    "ast_hash": "6e1bdddddfaa445a728dede795982f54",
+    "semantic_hash": "6e1bdddddfaa445a728dede795982f54"
+  },
+  "lib/utils/media_kit_guard.dart": {
+    "mtime": 1790629146.0001228,
+    "ast_hash": "073d8def3b67418ce61140825fb5edd8",
+    "semantic_hash": "073d8def3b67418ce61140825fb5edd8"
+  },
+  "lib/utils/safe_file_writer.dart": {
+    "mtime": 1790629146.000508,
+    "ast_hash": "007b37894a3b20c8bd44bb91739c9e98",
+    "semantic_hash": "007b37894a3b20c8bd44bb91739c9e98"
+  },
+  "lib/widgets/archive_password_prompt.dart": {
+    "mtime": 1790629145.9463084,
+    "ast_hash": "24503a530e74ad9f689a0a639fca0669",
+    "semantic_hash": "24503a530e74ad9f689a0a639fca0669"
+  },
+  "lib/widgets/batch_convert_dialog.dart": {
+    "mtime": 1790629145.9452212,
+    "ast_hash": "463b43725900ea4923e0009f6272183b",
+    "semantic_hash": "463b43725900ea4923e0009f6272183b"
+  },
+  "lib/widgets/convert_dialog.dart": {
+    "mtime": 1790629145.9472547,
+    "ast_hash": "7ecf05c29a7e26c02b047e9b793bf4d4",
+    "semantic_hash": "7ecf05c29a7e26c02b047e9b793bf4d4"
+  },
+  "lib/widgets/doc_view_scaffold.dart": {
+    "mtime": 1790629145.9546223,
+    "ast_hash": "fe823cdd8d6f1e72ec5c14af555448a1",
+    "semantic_hash": "fe823cdd8d6f1e72ec5c14af555448a1"
+  },
+  "lib/widgets/file_browser.dart": {
+    "mtime": 1790629145.9531057,
+    "ast_hash": "a274b02e75adfd1e47b3037dbdf72cc0",
+    "semantic_hash": "a274b02e75adfd1e47b3037dbdf72cc0"
+  },
+  "lib/widgets/file_browser/dialogs/batch_rename_dialog.dart": {
+    "mtime": 1790629145.993097,
+    "ast_hash": "734ff1a41821e4d1e4972a2cee523f09",
+    "semantic_hash": "734ff1a41821e4d1e4972a2cee523f09"
+  },
+  "lib/widgets/file_browser/dialogs/clipboard_history_dialog.dart": {
+    "mtime": 1790629145.994689,
+    "ast_hash": "e8f4858235f2dddd161c58c6b36333d0",
+    "semantic_hash": "e8f4858235f2dddd161c58c6b36333d0"
+  },
+  "lib/widgets/file_browser/dialogs/compress_dialog.dart": {
+    "mtime": 1790629145.9917653,
+    "ast_hash": "8727a227d9b4129390a30223ed1a1238",
+    "semantic_hash": "8727a227d9b4129390a30223ed1a1238"
+  },
+  "lib/widgets/file_browser/dialogs/file_browser_dialog_helpers.dart": {
+    "mtime": 1790629145.9942162,
+    "ast_hash": "dc71d9b1898d5fe61fee01caa49fbe1a",
+    "semantic_hash": "dc71d9b1898d5fe61fee01caa49fbe1a"
+  },
+  "lib/widgets/file_browser/dialogs/file_properties_dialog.dart": {
+    "mtime": 1790629145.998335,
+    "ast_hash": "35ebe4fb843cee53510bd0eb73bc51fa",
+    "semantic_hash": "35ebe4fb843cee53510bd0eb73bc51fa"
+  },
+  "lib/widgets/file_browser/dialogs/file_qr_dialog.dart": {
+    "mtime": 1790629145.993691,
+    "ast_hash": "04015232f09bd5e82e774a195ac73586",
+    "semantic_hash": "04015232f09bd5e82e774a195ac73586"
+  },
+  "lib/widgets/file_browser/dialogs/folder_picker_dialog.dart": {
+    "mtime": 1790629145.999107,
+    "ast_hash": "f60e41538a631ad162221b369722eb0a",
+    "semantic_hash": "f60e41538a631ad162221b369722eb0a"
+  },
+  "lib/widgets/file_browser/file_action_bottom_bar.dart": {
+    "mtime": 1790629145.9571588,
+    "ast_hash": "9812cb76b19c31fdb8dc7603a7cbd40d",
+    "semantic_hash": "9812cb76b19c31fdb8dc7603a7cbd40d"
+  },
+  "lib/widgets/file_browser/file_browser_app_bar.dart": {
+    "mtime": 1790629145.9680688,
+    "ast_hash": "09d13e6e864e1c28ebcd6e36c815ca27",
+    "semantic_hash": "09d13e6e864e1c28ebcd6e36c815ca27"
+  },
+  "lib/widgets/file_browser/file_browser_context_menu.dart": {
+    "mtime": 1790629145.9652326,
+    "ast_hash": "1412d9636da57a722cc9bf5e93f5450f",
+    "semantic_hash": "1412d9636da57a722cc9bf5e93f5450f"
+  },
+  "lib/widgets/file_browser/file_browser_controller.dart": {
+    "mtime": 1790629145.9622326,
+    "ast_hash": "e4464dd15a8b43d27bcde44c34d325e8",
+    "semantic_hash": "e4464dd15a8b43d27bcde44c34d325e8"
+  },
+  "lib/widgets/file_browser/file_browser_keyboard_handler.dart": {
+    "mtime": 1790629145.9732325,
+    "ast_hash": "7608549b03753ac62f1135b542206cdd",
+    "semantic_hash": "7608549b03753ac62f1135b542206cdd"
+  },
+  "lib/widgets/file_browser/file_browser_types.dart": {
+    "mtime": 1790629145.9822607,
+    "ast_hash": "c0662c8139b1aed94c579db66ca42e16",
+    "semantic_hash": "c0662c8139b1aed94c579db66ca42e16"
+  },
+  "lib/widgets/file_browser/file_grid_item.dart": {
+    "mtime": 1790629145.966433,
+    "ast_hash": "d2aaa138389264e778967f78bda0f2ed",
+    "semantic_hash": "d2aaa138389264e778967f78bda0f2ed"
+  },
+  "lib/widgets/file_browser/file_grid_view.dart": {
+    "mtime": 1790629145.9806576,
+    "ast_hash": "38d0bd261125527ae26d5cbad3b484bb",
+    "semantic_hash": "38d0bd261125527ae26d5cbad3b484bb"
+  },
+  "lib/widgets/file_browser/file_list_view.dart": {
+    "mtime": 1790629145.9598517,
+    "ast_hash": "d9f9c97f3f80b8a121d94e209188f815",
+    "semantic_hash": "d9f9c97f3f80b8a121d94e209188f815"
+  },
+  "lib/widgets/file_browser/file_operations_service.dart": {
+    "mtime": 1790636147.2545233,
+    "ast_hash": "77fb9c3dedd5c76092e0083646e9075b",
+    "semantic_hash": "77fb9c3dedd5c76092e0083646e9075b"
+  },
+  "lib/widgets/file_browser/video_thumbnail.dart": {
+    "mtime": 1790629145.9771862,
+    "ast_hash": "4059bcb58d6b8b59d942c6aa67bc7e4c",
+    "semantic_hash": "4059bcb58d6b8b59d942c6aa67bc7e4c"
+  },
+  "lib/widgets/now_playing_mini_bar.dart": {
+    "mtime": 1790629145.946746,
+    "ast_hash": "5884cd8dcc367674378728d191b26f87",
+    "semantic_hash": "5884cd8dcc367674378728d191b26f87"
+  },
+  "lib/widgets/premium_gate.dart": {
+    "mtime": 1790629145.9458563,
+    "ast_hash": "e017686c0524b41a78dc8c666a253790",
+    "semantic_hash": "e017686c0524b41a78dc8c666a253790"
+  },
+  "lib/widgets/preview_panel.dart": {
+    "mtime": 1790629145.9491017,
+    "ast_hash": "d4b78659a922f3804f1eb456ffa68c4e",
+    "semantic_hash": "d4b78659a922f3804f1eb456ffa68c4e"
+  },
+  "lib/widgets/video_mini_bar.dart": {
+    "mtime": 1790629145.955864,
+    "ast_hash": "de1ae599bf4e0f0bfdff14e6e268fb65",
+    "semantic_hash": "de1ae599bf4e0f0bfdff14e6e268fb65"
+  },
+  "linux/runner/main.cc": {
+    "mtime": 1787035580.473035,
+    "ast_hash": "0643b8609698e96b3abd63c210361a87",
+    "semantic_hash": "0643b8609698e96b3abd63c210361a87"
+  },
+  "linux/runner/my_application.cc": {
+    "mtime": 1787035580.470035,
+    "ast_hash": "a08b2714eee82484bf4ca83b09ccceb7",
+    "semantic_hash": "a08b2714eee82484bf4ca83b09ccceb7"
+  },
+  "linux/runner/my_application.h": {
+    "mtime": 1787035580.4751132,
+    "ast_hash": "326a85d68857137fdfe8698a0c071baf",
+    "semantic_hash": "326a85d68857137fdfe8698a0c071baf"
+  },
+  "patch_bt.py": {
+    "mtime": 1790584455.2369392,
+    "ast_hash": "95c7cd5db302ad44d5862c17f93db503",
+    "semantic_hash": "95c7cd5db302ad44d5862c17f93db503"
+  },
+  "patch_cloud_browser.py": {
+    "mtime": 1790532544.3566322,
+    "ast_hash": "c69b15ee05d5ef30f6f2d6bfa58bc51a",
+    "semantic_hash": "c69b15ee05d5ef30f6f2d6bfa58bc51a"
+  },
+  "patch_convert.py": {
+    "mtime": 1790532550.8371954,
+    "ast_hash": "ec1b04ff0c7fbad54f660b3ad769afea",
+    "semantic_hash": "ec1b04ff0c7fbad54f660b3ad769afea"
+  },
+  "patch_converter.py": {
+    "mtime": 1790585782.9081125,
+    "ast_hash": "6b7dd6df10feb2f9772ef5dbc7723bd9",
+    "semantic_hash": "6b7dd6df10feb2f9772ef5dbc7723bd9"
+  },
+  "patch_earn.py": {
+    "mtime": 1790584371.0313008,
+    "ast_hash": "6434db139089c228f9edc2182503fcfe",
+    "semantic_hash": "6434db139089c228f9edc2182503fcfe"
+  },
+  "patch_earn2.py": {
+    "mtime": 1790584489.448116,
+    "ast_hash": "4f299485d5c0f49735ace9e3f2cc2363",
+    "semantic_hash": "4f299485d5c0f49735ace9e3f2cc2363"
+  },
+  "patch_init.py": {
+    "mtime": 1790584404.0369408,
+    "ast_hash": "5b9ebb8cd6ef6e905b56108254dae00d",
+    "semantic_hash": "5b9ebb8cd6ef6e905b56108254dae00d"
+  },
+  "patch_init2.py": {
+    "mtime": 1790584768.9560375,
+    "ast_hash": "8971a5ac0501334aa3045a5313b61756",
+    "semantic_hash": "8971a5ac0501334aa3045a5313b61756"
+  },
+  "patch_init3.py": {
+    "mtime": 1790584790.844899,
+    "ast_hash": "51834d712f12c49fbf60cbe853d5aad4",
+    "semantic_hash": "51834d712f12c49fbf60cbe853d5aad4"
+  },
+  "patch_lan.py": {
+    "mtime": 1790584448.6767855,
+    "ast_hash": "230fb198057c7aa7dcdad985ce517168",
+    "semantic_hash": "230fb198057c7aa7dcdad985ce517168"
+  },
+  "patch_main.py": {
+    "mtime": 1790586218.4344082,
+    "ast_hash": "413278b531b86e79ee2cb639b3c0ee68",
+    "semantic_hash": "413278b531b86e79ee2cb639b3c0ee68"
+  },
+  "patch_pdf.py": {
+    "mtime": 1790532557.333621,
+    "ast_hash": "123bd602586c9524e0de048f50f5318c",
+    "semantic_hash": "123bd602586c9524e0de048f50f5318c"
+  },
+  "patch_points.py": {
+    "mtime": 1790584352.2829378,
+    "ast_hash": "8d4f6f558effad595cb08322d03e4484",
+    "semantic_hash": "8d4f6f558effad595cb08322d03e4484"
+  },
+  "patch_scanner.py": {
+    "mtime": 1790586269.1521623,
+    "ast_hash": "76f6d7806de0aaf4dc3e08b74d820073",
+    "semantic_hash": "76f6d7806de0aaf4dc3e08b74d820073"
+  },
+  "patch_settings.py": {
+    "mtime": 1790532536.5706391,
+    "ast_hash": "a927d215074b2d911e0a4283e2ada110",
+    "semantic_hash": "a927d215074b2d911e0a4283e2ada110"
+  },
+  "patch_tools.py": {
+    "mtime": 1790586210.955447,
+    "ast_hash": "47cd7e91eeca73b3285753d90ed8b0bc",
+    "semantic_hash": "47cd7e91eeca73b3285753d90ed8b0bc"
+  },
+  "patch_tools2.py": {
+    "mtime": 1790586260.6002018,
+    "ast_hash": "fa8400f7e1d88c697e6e286cec9ca578",
+    "semantic_hash": "fa8400f7e1d88c697e6e286cec9ca578"
+  },
+  "patch_ui.py": {
+    "mtime": 1790584782.7661197,
+    "ast_hash": "d356b3030f498e91982d2555cd56c6bf",
+    "semantic_hash": "d356b3030f498e91982d2555cd56c6bf"
+  },
+  "patch_video.py": {
+    "mtime": 1790408923.163299,
+    "ast_hash": "8892b247c07164906a8d517f1d0ec5e7",
+    "semantic_hash": "8892b247c07164906a8d517f1d0ec5e7"
+  },
+  "rename_app.py": {
+    "mtime": 1790588985.888518,
+    "ast_hash": "67cdfcb2bdb5d3ac2b369c71a2768fb3",
+    "semantic_hash": "67cdfcb2bdb5d3ac2b369c71a2768fb3"
+  },
+  "rewrite_docx_screen.py": {
+    "mtime": 1790585694.4533722,
+    "ast_hash": "58f8e5641a63730a4998660140d3e2b1",
+    "semantic_hash": "58f8e5641a63730a4998660140d3e2b1"
+  },
+  "rewrite_video.py": {
+    "mtime": 1790408946.6963327,
+    "ast_hash": "a6949608b949fae316d1c09a3e7ca5f5",
+    "semantic_hash": "a6949608b949fae316d1c09a3e7ca5f5"
+  },
+  "safe_patch_earn.py": {
+    "mtime": 1790584866.9686022,
+    "ast_hash": "f72e14ab0f708df3f7dcbdea154f8ee9",
+    "semantic_hash": "f72e14ab0f708df3f7dcbdea154f8ee9"
+  },
+  "test/adversarial_challenge_test.dart": {
+    "mtime": 1790584561.736005,
+    "ast_hash": "e0e486fb0fe5706073a4b3616d06ee8e",
+    "semantic_hash": "e0e486fb0fe5706073a4b3616d06ee8e"
+  },
+  "test/adversarial_remediation_test.dart": {
+    "mtime": 1790344866.3238907,
+    "ast_hash": "60a153256ab352bb7c326c88ee691f62",
+    "semantic_hash": "60a153256ab352bb7c326c88ee691f62"
+  },
+  "test/archive_password_test.dart": {
+    "mtime": 1789320877.3987134,
+    "ast_hash": "dcfd4fecd046ba0d9b4c57aad45fd3bb",
+    "semantic_hash": "dcfd4fecd046ba0d9b4c57aad45fd3bb"
+  },
+  "test/archive_service_test.dart": {
+    "mtime": 1789192008.0952635,
+    "ast_hash": "04d249ad7e9b67484f45a91fbf0d98e9",
+    "semantic_hash": "04d249ad7e9b67484f45a91fbf0d98e9"
+  },
+  "test/auth_screen_test.dart": {
+    "mtime": 1790633449.61236,
+    "ast_hash": "1f62d00295d3f8a0cf0f76c7a8208b2f",
+    "semantic_hash": "1f62d00295d3f8a0cf0f76c7a8208b2f"
+  },
+  "test/auth_service_test.dart": {
+    "mtime": 1790633330.436523,
+    "ast_hash": "2cfd744650e092e58c3ca5bebbd27f2e",
+    "semantic_hash": "2cfd744650e092e58c3ca5bebbd27f2e"
+  },
+  "test/bluetooth_service_test.dart": {
+    "mtime": 1789321399.2523131,
+    "ast_hash": "b62b18173e5798664eafae77f6a8269b",
+    "semantic_hash": "b62b18173e5798664eafae77f6a8269b"
+  },
+  "test/challenger_architecture_stress_test.dart": {
+    "mtime": 1790389140.7801375,
+    "ast_hash": "bf8b6a86e1a5bba0be667865d6c11ce7",
+    "semantic_hash": "bf8b6a86e1a5bba0be667865d6c11ce7"
+  },
+  "test/challenger_tier3_adversarial_test.dart": {
+    "mtime": 1790363273.3228157,
+    "ast_hash": "135492386a4e13e3abb6ac79971ad1ac",
+    "semantic_hash": "135492386a4e13e3abb6ac79971ad1ac"
+  },
+  "test/cloud_service_test.dart": {
+    "mtime": 1789321399.254313,
+    "ast_hash": "a9193e8d199706808888530012f2e7b2",
+    "semantic_hash": "a9193e8d199706808888530012f2e7b2"
+  },
+  "test/dlna_cast_test.dart": {
+    "mtime": 1789320750.4527447,
+    "ast_hash": "ac0473d08afe80edc56f4aead93a7401",
+    "semantic_hash": "ac0473d08afe80edc56f4aead93a7401"
+  },
+  "test/doc_converter_test.dart": {
+    "mtime": 1788596786.9793723,
+    "ast_hash": "1378a481a8a87725e36e452bdd218c9c",
+    "semantic_hash": "1378a481a8a87725e36e452bdd218c9c"
+  },
+  "test/docx_hidden_text_test.dart": {
+    "mtime": 1789328355.6976345,
+    "ast_hash": "15611d1099aaa352ecd516d17bf9ff5a",
+    "semantic_hash": "15611d1099aaa352ecd516d17bf9ff5a"
+  },
+  "test/docx_reader_realdocx_test.dart": {
+    "mtime": 1790585846.4473395,
+    "ast_hash": "a2f08bf605dbb4ef362b4a799f99229a",
+    "semantic_hash": "a2f08bf605dbb4ef362b4a799f99229a"
+  },
+  "test/docx_reader_test.dart": {
+    "mtime": 1790586291.9670606,
+    "ast_hash": "3d192f62272f83b28e2518f728175cd8",
+    "semantic_hash": "3d192f62272f83b28e2518f728175cd8"
+  },
+  "test/donation_service_test.dart": {
+    "mtime": 1787106763.1987305,
+    "ast_hash": "9d8f5eb0db94a24aa468477b3b8022b9",
+    "semantic_hash": "9d8f5eb0db94a24aa468477b3b8022b9"
+  },
+  "test/entitlement_service_test.dart": {
+    "mtime": 1789321399.2553132,
+    "ast_hash": "3313edbf0c4a12a2da56f5cf723090ed",
+    "semantic_hash": "3313edbf0c4a12a2da56f5cf723090ed"
+  },
+  "test/file_item_test.dart": {
+    "mtime": 1787009087.2558327,
+    "ast_hash": "d9d487fb45343818c8b635be02db643b",
+    "semantic_hash": "d9d487fb45343818c8b635be02db643b"
+  },
+  "test/file_open_router_test.dart": {
+    "mtime": 1789132497.7849095,
+    "ast_hash": "cd565532150305c1ba7761c236747b0f",
+    "semantic_hash": "cd565532150305c1ba7761c236747b0f"
+  },
+  "test/file_utils_test.dart": {
+    "mtime": 1787011846.8874464,
+    "ast_hash": "59bc2b533318f11f52f90e32c2f3a950",
+    "semantic_hash": "59bc2b533318f11f52f90e32c2f3a950"
+  },
+  "test/folder_graph_test.dart": {
+    "mtime": 1787040465.2215197,
+    "ast_hash": "b5f70907d40d523c6aacb0a3fca452a2",
+    "semantic_hash": "b5f70907d40d523c6aacb0a3fca452a2"
+  },
+  "test/ftp_auth_gate_test.dart": {
+    "mtime": 1788964736.727932,
+    "ast_hash": "713630f893b9be857fef1c8dfeab91f6",
+    "semantic_hash": "713630f893b9be857fef1c8dfeab91f6"
+  },
+  "test/ftp_probe_test.dart": {
+    "mtime": 1789321399.257313,
+    "ast_hash": "bd0eb355b4c1c96dd5ef1806de11f3dd",
+    "semantic_hash": "bd0eb355b4c1c96dd5ef1806de11f3dd"
+  },
+  "test/ftp_session_isolation_test.dart": {
+    "mtime": 1789252804.1858249,
+    "ast_hash": "948d121c9f3458493ba9afd2d5c29231",
+    "semantic_hash": "948d121c9f3458493ba9afd2d5c29231"
+  },
+  "test/image_viewer_delete_test.dart": {
+    "mtime": 1790634995.2360601,
+    "ast_hash": "a7854b41793f89390c385766170b399c",
+    "semantic_hash": "a7854b41793f89390c385766170b399c"
+  },
+  "test/network_profile_model_test.dart": {
+    "mtime": 1789321399.259313,
+    "ast_hash": "451588c296ed7152a9c51f718f141566",
+    "semantic_hash": "451588c296ed7152a9c51f718f141566"
+  },
+  "test/network_screen_test.dart": {
+    "mtime": 1788964667.8228528,
+    "ast_hash": "005b8470594c78a0a97f39c49cc2e3e1",
+    "semantic_hash": "005b8470594c78a0a97f39c49cc2e3e1"
+  },
+  "test/network_service_test.dart": {
+    "mtime": 1787095473.6814868,
+    "ast_hash": "3ce22017d02d45ee818210ffca09ef98",
+    "semantic_hash": "3ce22017d02d45ee818210ffca09ef98"
+  },
+  "test/pdf_convert_regression_test.dart": {
+    "mtime": 1789327295.9396539,
+    "ast_hash": "fcd2904669e9de7c4263386d25cdb86b",
+    "semantic_hash": "fcd2904669e9de7c4263386d25cdb86b"
+  },
+  "test/pdf_engine_render_test.dart": {
+    "mtime": 1788860321.4009328,
+    "ast_hash": "1f5da5b3e4c3061a22d800c34a188e76",
+    "semantic_hash": "1f5da5b3e4c3061a22d800c34a188e76"
+  },
+  "test/pdf_reader_fallback_test.dart": {
+    "mtime": 1788889062.9113834,
+    "ast_hash": "e7fd804cfb3a56cb615441d7f3c2651f",
+    "semantic_hash": "e7fd804cfb3a56cb615441d7f3c2651f"
+  },
+  "test/playback_resume_policy_test.dart": {
+    "mtime": 1789159746.768224,
+    "ast_hash": "1c5efe74a5d9db1dd3f61307ce32d80a",
+    "semantic_hash": "1c5efe74a5d9db1dd3f61307ce32d80a"
+  },
+  "test/playback_resume_store_test.dart": {
+    "mtime": 1789159714.251181,
+    "ast_hash": "4f464ed8ed184fc26049b622e37c2df4",
+    "semantic_hash": "4f464ed8ed184fc26049b622e37c2df4"
+  },
+  "test/pptx_reader_test.dart": {
+    "mtime": 1789320508.4196095,
+    "ast_hash": "e3a6cd10302484bfbf6387a733b25393",
+    "semantic_hash": "e3a6cd10302484bfbf6387a733b25393"
+  },
+  "test/real_pdf_test.dart": {
+    "mtime": 1788669720.2956498,
+    "ast_hash": "b7f4101f10dec6443c633c1caaa3a74c",
+    "semantic_hash": "b7f4101f10dec6443c633c1caaa3a74c"
+  },
+  "test/real_ruet_markdown_test.dart": {
+    "mtime": 1788727463.165317,
+    "ast_hash": "5263963e1aabf6418cf18d7bec6234a8",
+    "semantic_hash": "5263963e1aabf6418cf18d7bec6234a8"
+  },
+  "test/remediation_audit_test.dart": {
+    "mtime": 1790329922.9798357,
+    "ast_hash": "e2176f49bac9da6cb39b287c80ad09cc",
+    "semantic_hash": "e2176f49bac9da6cb39b287c80ad09cc"
+  },
+  "test/remediation_tier3_test.dart": {
+    "mtime": 1790362660.4644904,
+    "ast_hash": "8be1e4f138dce8bd31bda53e1ab46dae",
+    "semantic_hash": "8be1e4f138dce8bd31bda53e1ab46dae"
+  },
+  "test/saf_service_test.dart": {
+    "mtime": 1789303089.2410338,
+    "ast_hash": "5e5a5a3e61a8b2d6e681ab2ae8533014",
+    "semantic_hash": "5e5a5a3e61a8b2d6e681ab2ae8533014"
+  },
+  "test/search_service_test.dart": {
+    "mtime": 1788075104.921708,
+    "ast_hash": "c22f92f7a309c3fb1965b96e05e6783a",
+    "semantic_hash": "c22f92f7a309c3fb1965b96e05e6783a"
+  },
+  "test/secure_delete_test.dart": {
+    "mtime": 1788072595.8737557,
+    "ast_hash": "457ebffeb23d7f630f7aa4ddef0b6c7e",
+    "semantic_hash": "457ebffeb23d7f630f7aa4ddef0b6c7e"
+  },
+  "test/spreadsheet_html_builder_test.dart": {
+    "mtime": 1790592909.2245424,
+    "ast_hash": "032d0ba3e31d8f77c2c75ea3c8058b95",
+    "semantic_hash": "032d0ba3e31d8f77c2c75ea3c8058b95"
+  },
+  "test/tls_cert_test.dart": {
+    "mtime": 1789320817.7851593,
+    "ast_hash": "6b778767a33c07d6c423a942561b2920",
+    "semantic_hash": "6b778767a33c07d6c423a942561b2920"
+  },
+  "test/track_tags_test.dart": {
+    "mtime": 1789320611.4934597,
+    "ast_hash": "9859fdf599b4329c3f22ba05eef0a2b0",
+    "semantic_hash": "9859fdf599b4329c3f22ba05eef0a2b0"
+  },
+  "test/ui_overflow_test.dart": {
+    "mtime": 1790589077.9790928,
+    "ast_hash": "02cd0acd9c6ad86886586c4a7d84be02",
+    "semantic_hash": "02cd0acd9c6ad86886586c4a7d84be02"
+  },
+  "test/unmounted_setstate_lifecycle_test.dart": {
+    "mtime": 1790374253.454965,
+    "ast_hash": "0c684dd713b30a50481fc6e2847f62d1",
+    "semantic_hash": "0c684dd713b30a50481fc6e2847f62d1"
+  },
+  "test/utf8_output_test.dart": {
+    "mtime": 1788965481.5230005,
+    "ast_hash": "182725b9992b153e06ea9303675029db",
+    "semantic_hash": "182725b9992b153e06ea9303675029db"
+  },
+  "test/web_share_server_test.dart": {
+    "mtime": 1790601637.2838476,
+    "ast_hash": "5bd50d86f86f71feae11dd83b006fd54",
+    "semantic_hash": "5bd50d86f86f71feae11dd83b006fd54"
+  },
+  "test/web_share_tls_test.dart": {
+    "mtime": 1789321580.058564,
+    "ast_hash": "c071f10c2621c0e371da034bdd4930bf",
+    "semantic_hash": "c071f10c2621c0e371da034bdd4930bf"
+  },
+  "test/widget_test.dart": {
+    "mtime": 1790589077.9799023,
+    "ast_hash": "f8a062fc37d6cd1798c03058bf012a6f",
+    "semantic_hash": "f8a062fc37d6cd1798c03058bf012a6f"
+  },
+  "test/xlsx_convert_test.dart": {
+    "mtime": 1789320465.9606714,
+    "ast_hash": "098f9c6d5a3584de0a185f181a358687",
+    "semantic_hash": "098f9c6d5a3584de0a185f181a358687"
+  },
+  "test_auth.dart": {
+    "mtime": 1790626947.29214,
+    "ast_hash": "565a0b3d1e590946594b66444643c3b6",
+    "semantic_hash": "565a0b3d1e590946594b66444643c3b6"
+  },
+  "test_firebase_err.dart": {
+    "mtime": 1790627071.83748,
+    "ast_hash": "1163211ecb7b0f9b8fda968e0faad378",
+    "semantic_hash": "1163211ecb7b0f9b8fda968e0faad378"
+  },
+  "test_tab.dart": {
+    "mtime": 1790627022.667729,
+    "ast_hash": "652b61dc06b6d3467c67c69f447e61c5",
+    "semantic_hash": "652b61dc06b6d3467c67c69f447e61c5"
+  },
+  "tool/setup_release_signing.sh": {
+    "mtime": 1789220044.7988427,
+    "ast_hash": "6adf4b5dcb911f21e964c80bc7db240e",
+    "semantic_hash": "6adf4b5dcb911f21e964c80bc7db240e"
+  },
+  "tools/verify_ruet_convert.py": {
+    "mtime": 1788727487.8843126,
+    "ast_hash": "961564283be0283a8bc9d9b6dc386cc2",
+    "semantic_hash": "961564283be0283a8bc9d9b6dc386cc2"
+  },
+  ".agents/teamwork/ORIGINAL_REQUEST.md": {
+    "mtime": 1790364967.0508094,
+    "ast_hash": "d7b81de6ea9871268f0176f0ee2e4704",
+    "semantic_hash": "d7b81de6ea9871268f0176f0ee2e4704"
+  },
+  ".agents/teamwork/PROJECT.md": {
+    "mtime": 1790390439.4204967,
+    "ast_hash": "be6ae22ffc653800278b5a88d2d2e6e1",
+    "semantic_hash": "be6ae22ffc653800278b5a88d2d2e6e1"
+  },
+  ".agents/teamwork/auditor_1/BRIEFING.md": {
+    "mtime": 1790330195.3759902,
+    "ast_hash": "7a8ee1595e2bf027f86d510d53e6d182",
+    "semantic_hash": "7a8ee1595e2bf027f86d510d53e6d182"
+  },
+  ".agents/teamwork/auditor_1/DISPATCH.md": {
+    "mtime": 1790330189.7380073,
+    "ast_hash": "00e2f07bd1b558762287a3577e229a6c",
+    "semantic_hash": "00e2f07bd1b558762287a3577e229a6c"
+  },
+  ".agents/teamwork/auditor_3_1/BRIEFING.md": {
+    "mtime": 1790345475.1138904,
+    "ast_hash": "12b365834ea05b23a3e7ac1b77078a5a",
+    "semantic_hash": "12b365834ea05b23a3e7ac1b77078a5a"
+  },
+  ".agents/teamwork/auditor_3_1/DISPATCH.md": {
+    "mtime": 1790345244.2553089,
+    "ast_hash": "4f92ae623b8a8053456f8e52333e8c43",
+    "semantic_hash": "4f92ae623b8a8053456f8e52333e8c43"
+  },
+  ".agents/teamwork/auditor_3_1/handoff.md": {
+    "mtime": 1790345490.4838612,
+    "ast_hash": "9ed28383f2ea268945951beb2fa95c7f",
+    "semantic_hash": "9ed28383f2ea268945951beb2fa95c7f"
+  },
+  ".agents/teamwork/auditor_4_1/BRIEFING.md": {
+    "mtime": 1790363281.3268037,
+    "ast_hash": "c490a4b60dca2e54115da8528bc3dae2",
+    "semantic_hash": "c490a4b60dca2e54115da8528bc3dae2"
+  },
+  ".agents/teamwork/auditor_4_1/DISPATCH.md": {
+    "mtime": 1790362910.4585824,
+    "ast_hash": "f49559338a28b679d492c44be9434123",
+    "semantic_hash": "f49559338a28b679d492c44be9434123"
+  },
+  ".agents/teamwork/auditor_4_1/handoff.md": {
+    "mtime": 1790363274.2318144,
+    "ast_hash": "181cb513802322a2b13592d05ba0bc74",
+    "semantic_hash": "181cb513802322a2b13592d05ba0bc74"
+  },
+  ".agents/teamwork/auditor_5_1/BRIEFING.md": {
+    "mtime": 1790389259.8725224,
+    "ast_hash": "f41d37b2382e49705ea72538304002e0",
+    "semantic_hash": "f41d37b2382e49705ea72538304002e0"
+  },
+  ".agents/teamwork/auditor_5_1/DISPATCH.md": {
+    "mtime": 1790388889.3214464,
+    "ast_hash": "18848a9e74eac2cced376d807514b266",
+    "semantic_hash": "18848a9e74eac2cced376d807514b266"
+  },
+  ".agents/teamwork/auditor_5_1/handoff.md": {
+    "mtime": 1790389273.7944505,
+    "ast_hash": "bf495f1b9102cff8fcfd188a8d79a15f",
+    "semantic_hash": "bf495f1b9102cff8fcfd188a8d79a15f"
+  },
+  ".agents/teamwork/challenger_1/BRIEFING.md": {
+    "mtime": 1790330198.8859797,
+    "ast_hash": "29de8c9a2c739da13c4688fe4868134a",
+    "semantic_hash": "29de8c9a2c739da13c4688fe4868134a"
+  },
+  ".agents/teamwork/challenger_1/DISPATCH.md": {
+    "mtime": 1790330192.3709993,
+    "ast_hash": "fdca5536b3bff9f509cfdd3871d4be34",
+    "semantic_hash": "fdca5536b3bff9f509cfdd3871d4be34"
+  },
+  ".agents/teamwork/challenger_2/BRIEFING.md": {
+    "mtime": 1790330184.4080234,
+    "ast_hash": "5f626231c6bfbcd9ad20598636e460af",
+    "semantic_hash": "5f626231c6bfbcd9ad20598636e460af"
+  },
+  ".agents/teamwork/challenger_2/DISPATCH.md": {
+    "mtime": 1790330178.4860413,
+    "ast_hash": "31e0bf1bf66104199e1e111ef0cb9d91",
+    "semantic_hash": "31e0bf1bf66104199e1e111ef0cb9d91"
+  },
+  ".agents/teamwork/challenger_2/progress.md": {
+    "mtime": 1790330187.813013,
+    "ast_hash": "774ea3fa49d6d4a26964f6393b3e3501",
+    "semantic_hash": "774ea3fa49d6d4a26964f6393b3e3501"
+  },
+  ".agents/teamwork/challenger_3_1/BRIEFING.md": {
+    "mtime": 1790344968.7367349,
+    "ast_hash": "6ca9dcce224c17d68fbb9d724876f4a0",
+    "semantic_hash": "6ca9dcce224c17d68fbb9d724876f4a0"
+  },
+  ".agents/teamwork/challenger_3_1/handoff.md": {
+    "mtime": 1790344989.081707,
+    "ast_hash": "9c156e9301e50f1b385266ad21aee6d4",
+    "semantic_hash": "9c156e9301e50f1b385266ad21aee6d4"
+  },
+  ".agents/teamwork/challenger_3_2/BRIEFING.md": {
+    "mtime": 1790345150.287465,
+    "ast_hash": "99e46fda452bb1e6082db9fa401665d6",
+    "semantic_hash": "99e46fda452bb1e6082db9fa401665d6"
+  },
+  ".agents/teamwork/challenger_3_2/handoff.md": {
+    "mtime": 1790345170.2714326,
+    "ast_hash": "aae7004eab7693f0bd996d7705c5ee15",
+    "semantic_hash": "aae7004eab7693f0bd996d7705c5ee15"
+  },
+  ".agents/teamwork/challenger_4_1/BRIEFING.md": {
+    "mtime": 1790363690.3723543,
+    "ast_hash": "872cacd870ccab198e7a37c5352e2355",
+    "semantic_hash": "872cacd870ccab198e7a37c5352e2355"
+  },
+  ".agents/teamwork/challenger_4_1/handoff.md": {
+    "mtime": 1790363704.678343,
+    "ast_hash": "70f574446828bd2c609b2bfeb944d378",
+    "semantic_hash": "70f574446828bd2c609b2bfeb944d378"
+  },
+  ".agents/teamwork/challenger_4_2/BRIEFING.md": {
+    "mtime": 1790363480.4465492,
+    "ast_hash": "1d50d25bee335eae5a82101676b3ac13",
+    "semantic_hash": "1d50d25bee335eae5a82101676b3ac13"
+  },
+  ".agents/teamwork/challenger_4_2/handoff.md": {
+    "mtime": 1790363498.18653,
+    "ast_hash": "34d1f673f46cf9f291219782ed50defd",
+    "semantic_hash": "34d1f673f46cf9f291219782ed50defd"
+  },
+  ".agents/teamwork/challenger_5_1/BRIEFING.md": {
+    "mtime": 1790389678.6383736,
+    "ast_hash": "c04063dc07ce6e25e82cbbf498c59a7d",
+    "semantic_hash": "c04063dc07ce6e25e82cbbf498c59a7d"
+  },
+  ".agents/teamwork/reviewer_1/handoff.md": {
+    "mtime": 1790308851.2065926,
+    "ast_hash": "f18b0a574e68eb2f1776cc6589d007e2",
+    "semantic_hash": "f18b0a574e68eb2f1776cc6589d007e2"
+  },
+  ".agents/teamwork/reviewer_1/progress.md": {
+    "mtime": 1790330216.983925,
+    "ast_hash": "1ad187e816c5fe39f8ea30cc9d369ffb",
+    "semantic_hash": "1ad187e816c5fe39f8ea30cc9d369ffb"
+  },
+  ".agents/teamwork/reviewer_1/review_report.md": {
+    "mtime": 1790308824.2646005,
+    "ast_hash": "10f286eb2832484ee098f910eb0b4bcd",
+    "semantic_hash": "10f286eb2832484ee098f910eb0b4bcd"
+  },
+  ".agents/teamwork/reviewer_2/BRIEFING.md": {
+    "mtime": 1790330188.5960107,
+    "ast_hash": "c92f480c2e70e96b81d9cbb9b0fbc4d3",
+    "semantic_hash": "c92f480c2e70e96b81d9cbb9b0fbc4d3"
+  },
+  ".agents/teamwork/reviewer_2/DISPATCH.md": {
+    "mtime": 1790330182.1130304,
+    "ast_hash": "b3e57318a2c596aba49792bbea7ca23f",
+    "semantic_hash": "b3e57318a2c596aba49792bbea7ca23f"
+  },
+  ".agents/teamwork/reviewer_3_1/BRIEFING.md": {
+    "mtime": 1790344564.6245925,
+    "ast_hash": "28c69ad16f1daf287e5b4d0764c3ce34",
+    "semantic_hash": "28c69ad16f1daf287e5b4d0764c3ce34"
+  },
+  ".agents/teamwork/reviewer_3_1/DISPATCH.md": {
+    "mtime": 1790344350.779087,
+    "ast_hash": "109ffc250648945c17157e1157f0ea23",
+    "semantic_hash": "109ffc250648945c17157e1157f0ea23"
+  },
+  ".agents/teamwork/reviewer_3_1/handoff.md": {
+    "mtime": 1790344585.0385454,
+    "ast_hash": "89798f87006a7f85eba6971f4b5f6e8e",
+    "semantic_hash": "89798f87006a7f85eba6971f4b5f6e8e"
+  },
+  ".agents/teamwork/reviewer_3_1/progress.md": {
+    "mtime": 1790344568.8665829,
+    "ast_hash": "8732e19b55fe9512e960e7c83de73152",
+    "semantic_hash": "8732e19b55fe9512e960e7c83de73152"
+  },
+  ".agents/teamwork/reviewer_3_2/BRIEFING.md": {
+    "mtime": 1790344609.0504897,
+    "ast_hash": "4506a314aef1ace2723cd2eadc99bda3",
+    "semantic_hash": "4506a314aef1ace2723cd2eadc99bda3"
+  },
+  ".agents/teamwork/reviewer_3_2/DISPATCH.md": {
+    "mtime": 1790344339.0841138,
+    "ast_hash": "93fff01bdd2d468b9f876cc33d70b471",
+    "semantic_hash": "93fff01bdd2d468b9f876cc33d70b471"
+  },
+  ".agents/teamwork/reviewer_3_2/handoff.md": {
+    "mtime": 1790344596.820518,
+    "ast_hash": "f94a068deecdbf6e3db013e6dbe099fa",
+    "semantic_hash": "f94a068deecdbf6e3db013e6dbe099fa"
+  },
+  ".agents/teamwork/reviewer_3_2/progress.md": {
+    "mtime": 1790344614.046478,
+    "ast_hash": "ab899c08f5ff0dc308cd95baba735494",
+    "semantic_hash": "ab899c08f5ff0dc308cd95baba735494"
+  },
+  ".agents/teamwork/reviewer_4_1/BRIEFING.md": {
+    "mtime": 1790363164.3649974,
+    "ast_hash": "ce0ca48a680fba0e010cadcc97c93423",
+    "semantic_hash": "ce0ca48a680fba0e010cadcc97c93423"
+  },
+  ".agents/teamwork/reviewer_4_1/DISPATCH.md": {
+    "mtime": 1790362914.175572,
+    "ast_hash": "f9e122adc89306bdf6937b31fc95f7a6",
+    "semantic_hash": "f9e122adc89306bdf6937b31fc95f7a6"
+  },
+  ".agents/teamwork/reviewer_4_1/handoff.md": {
+    "mtime": 1790363185.858959,
+    "ast_hash": "4c5ddf0bf6cebb822a1be3ed4c79cf86",
+    "semantic_hash": "4c5ddf0bf6cebb822a1be3ed4c79cf86"
+  },
+  ".agents/teamwork/reviewer_4_1/progress.md": {
+    "mtime": 1790363204.6569264,
+    "ast_hash": "d16feb79bc7a1e63e9fd6aed36aafdce",
+    "semantic_hash": "d16feb79bc7a1e63e9fd6aed36aafdce"
+  },
+  ".agents/teamwork/reviewer_4_2/BRIEFING.md": {
+    "mtime": 1790363273.200816,
+    "ast_hash": "2ce00fa91ebbb55e97b7c534e724133e",
+    "semantic_hash": "2ce00fa91ebbb55e97b7c534e724133e"
+  },
+  ".agents/teamwork/reviewer_4_2/DISPATCH.md": {
+    "mtime": 1790362915.1945689,
+    "ast_hash": "6c28a5c17520b3f8d08c4afbc5409fd3",
+    "semantic_hash": "6c28a5c17520b3f8d08c4afbc5409fd3"
+  },
+  ".agents/teamwork/reviewer_4_2/handoff.md": {
+    "mtime": 1790363295.5447826,
+    "ast_hash": "564a8a7d05a08a1895281fda412e7c6d",
+    "semantic_hash": "564a8a7d05a08a1895281fda412e7c6d"
+  },
+  ".agents/teamwork/reviewer_4_2/progress.md": {
+    "mtime": 1790363300.4397755,
+    "ast_hash": "b962c1806ad56e6c0c978822c6006af4",
+    "semantic_hash": "b962c1806ad56e6c0c978822c6006af4"
+  },
+  "linux/CMakeLists.txt": {
+    "mtime": 1787035580.485035,
+    "ast_hash": "d0a4f33934d3cbeb338b453bd165c85c",
+    "semantic_hash": "d0a4f33934d3cbeb338b453bd165c85c"
+  },
+  "linux/runner/CMakeLists.txt": {
+    "mtime": 1787035580.4450355,
+    "ast_hash": "6d75431dc21756981b53a7494c836311",
+    "semantic_hash": "6d75431dc21756981b53a7494c836311"
+  },
+  ".agents/teamwork/explorer_5_2/handoff.md": {
+    "mtime": 1790371811.8178313,
+    "ast_hash": "6923854137ffb97591fb0153891f16ff",
+    "semantic_hash": ""
+  },
+  ".agents/teamwork/explorer_5_2/progress.md": {
+    "mtime": 1790371855.6568038,
+    "ast_hash": "2480e4358b604131e8b54fdd512be3ce",
+    "semantic_hash": ""
+  },
+  ".agents/teamwork/explorer_5_2/report.md": {
+    "mtime": 1790371797.4448404,
+    "ast_hash": "e9d14c1c7d6666bfdc9c3dc6ce180672",
+    "semantic_hash": ""
+  },
+  ".agents/teamwork/explorer_5_3/BRIEFING.md": {
+    "mtime": 1790371304.0581632,
+    "ast_hash": "be0aea0dc15ad74940e8bb125b9fceee",
+    "semantic_hash": ""
+  },
+  ".agents/teamwork/explorer_5_3/DISPATCH.md": {
+    "mtime": 1790370948.4994216,
+    "ast_hash": "53cf9f2c79e8dcba7c3ba583be43ed53",
+    "semantic_hash": ""
+  },
+  ".agents/teamwork/explorer_5_3/handoff.md": {
+    "mtime": 1790371291.6601717,
+    "ast_hash": "5b64d746704057a25498792ac479e491",
+    "semantic_hash": ""
+  },
+  ".agents/teamwork/explorer_5_3/progress.md": {
+    "mtime": 1790371319.0951529,
+    "ast_hash": "2ef847c934e7cda8ec6f87228f1d5a0c",
+    "semantic_hash": ""
+  },
+  ".agents/teamwork/explorer_5_3/report.md": {
+    "mtime": 1790371273.3091843,
+    "ast_hash": "24d7a07b2427074403f4d158c61aeb49",
+    "semantic_hash": ""
+  },
+  ".agents/teamwork/explorer_r1_r4_1/BRIEFING.md": {
+    "mtime": 1790328919.8709743,
+    "ast_hash": "9df85b3538c1c98c8eb4ca416520ca38",
+    "semantic_hash": ""
+  },
+  ".agents/teamwork/explorer_r1_r4_1/DISPATCH.md": {
+    "mtime": 1790328472.1914341,
+    "ast_hash": "d0119919a237d7b5d44306ff8455aa82",
+    "semantic_hash": ""
+  },
+  ".agents/teamwork/explorer_r1_r4_1/handoff.md": {
+    "mtime": 1790328945.9238236,
+    "ast_hash": "8b577e05affdf02f459cf8c9ab44f4ce",
+    "semantic_hash": ""
+  },
+  ".agents/teamwork/explorer_r1_r4_1/progress.md": {
+    "mtime": 1790328950.1067996,
+    "ast_hash": "95f8ddc560f12598e87dc4a370db0331",
+    "semantic_hash": ""
+  },
+  ".agents/teamwork/explorer_r2_r3_1/BRIEFING.md": {
+    "mtime": 1790329134.0738387,
+    "ast_hash": "546932f5080d6d290ba28b2a94c2275b",
+    "semantic_hash": ""
+  },
+  ".agents/teamwork/explorer_r2_r3_1/DISPATCH.md": {
+    "mtime": 1790328469.6374602,
+    "ast_hash": "2e0e5dff5350b4b02c8453a86c4857f9",
+    "semantic_hash": ""
+  },
+  ".agents/teamwork/explorer_r2_r3_1/handoff.md": {
+    "mtime": 1790329152.3917515,
+    "ast_hash": "eeaa6cfb3d0a58bb27b5541f1882d119",
+    "semantic_hash": ""
+  },
+  ".agents/teamwork/explorer_r2_r3_1/progress.md": {
+    "mtime": 1790329096.4000227,
+    "ast_hash": "7b26a3ee5202d800cc277dd14a27daf2",
+    "semantic_hash": ""
+  },
+  ".agents/teamwork/explorer_r5_1/BRIEFING.md": {
+    "mtime": 1790328868.4512844,
+    "ast_hash": "af428f1f1b8359dae666d483f39d3e67",
+    "semantic_hash": ""
+  },
+  ".agents/teamwork/explorer_r5_1/DISPATCH.md": {
+    "mtime": 1790328463.4295242,
+    "ast_hash": "34431cf3856481e26d1419cf6b3a0f73",
+    "semantic_hash": ""
+  },
+  ".agents/teamwork/explorer_r5_1/handoff.md": {
+    "mtime": 1790328892.1141398,
+    "ast_hash": "43b1373cf66f335497aaf592a62107fd",
+    "semantic_hash": ""
+  },
+  ".agents/teamwork/explorer_r5_1/progress.md": {
+    "mtime": 1790328929.2959194,
+    "ast_hash": "cdf4e9d41c1b76e10727dbe9d45ec2a4",
+    "semantic_hash": ""
+  },
+  ".agents/teamwork/explorer_survey_1/BRIEFING.md": {
+    "mtime": 1790308105.8049917,
+    "ast_hash": "a22b8aa7e154fc223a89e035b53c33aa",
+    "semantic_hash": ""
+  },
+  ".agents/teamwork/explorer_survey_1/DISPATCH.md": {
+    "mtime": 1790307395.6297197,
+    "ast_hash": "b5bbb52357dc2eec2bbbe0973975b544",
+    "semantic_hash": ""
+  },
+  ".agents/teamwork/auditor_1/progress.md": {
+    "mtime": 1790330198.8179798,
+    "ast_hash": "18fd81e36aecd486c953227586549dfa",
+    "semantic_hash": "18fd81e36aecd486c953227586549dfa"
+  },
+  ".agents/teamwork/auditor_3_1/progress.md": {
+    "mtime": 1790345496.0228508,
+    "ast_hash": "b29d0de141b99a11f78e90607c8adce1",
+    "semantic_hash": "b29d0de141b99a11f78e90607c8adce1"
+  },
+  ".agents/teamwork/auditor_4_1/progress.md": {
+    "mtime": 1790363287.5357945,
+    "ast_hash": "1c469a6cd5df040af658da66f0b8267a",
+    "semantic_hash": "1c469a6cd5df040af658da66f0b8267a"
+  },
+  ".agents/teamwork/auditor_5_1/progress.md": {
+    "mtime": 1790389248.7935796,
+    "ast_hash": "695176c2c2b65c9fc8087c8666505714",
+    "semantic_hash": "695176c2c2b65c9fc8087c8666505714"
+  },
+  ".agents/teamwork/challenger_1/progress.md": {
+    "mtime": 1790330202.783968,
+    "ast_hash": "7fc3bf2ab9bd77c65f9c8a88005b19fd",
+    "semantic_hash": "7fc3bf2ab9bd77c65f9c8a88005b19fd"
+  },
+  ".agents/teamwork/challenger_3_1/DISPATCH.md": {
+    "mtime": 1790344695.0472896,
+    "ast_hash": "0ab0bf6a73491a98f84c690468f52219",
+    "semantic_hash": "0ab0bf6a73491a98f84c690468f52219"
+  },
+  ".agents/teamwork/challenger_3_1/progress.md": {
+    "mtime": 1790344975.2027261,
+    "ast_hash": "42d31d3d86fe93e34dd0aaea9d902412",
+    "semantic_hash": "42d31d3d86fe93e34dd0aaea9d902412"
+  },
+  ".agents/teamwork/challenger_3_2/DISPATCH.md": {
+    "mtime": 1790344704.8652668,
+    "ast_hash": "a32916ca09c897c3b7c70b46bbe4ddc5",
+    "semantic_hash": "a32916ca09c897c3b7c70b46bbe4ddc5"
+  },
+  ".agents/teamwork/challenger_3_2/progress.md": {
+    "mtime": 1790345156.1134555,
+    "ast_hash": "854d0f103760e504ff66b5987deb5c49",
+    "semantic_hash": "854d0f103760e504ff66b5987deb5c49"
+  },
+  ".agents/teamwork/challenger_4_1/DISPATCH.md": {
+    "mtime": 1790362913.9845724,
+    "ast_hash": "1174b4947ee950ecc9e6008caaaffd4e",
+    "semantic_hash": "1174b4947ee950ecc9e6008caaaffd4e"
+  },
+  ".agents/teamwork/challenger_4_1/progress.md": {
+    "mtime": 1790363709.2613397,
+    "ast_hash": "397c038ab5865d7bd7f1955e8b425e8d",
+    "semantic_hash": "397c038ab5865d7bd7f1955e8b425e8d"
+  },
+  ".agents/teamwork/challenger_4_2/DISPATCH.md": {
+    "mtime": 1790362910.984581,
+    "ast_hash": "5732138bdec8bb7f52f3d9bed936adc9",
+    "semantic_hash": "5732138bdec8bb7f52f3d9bed936adc9"
+  },
+  ".agents/teamwork/challenger_4_2/progress.md": {
+    "mtime": 1790363484.8695445,
+    "ast_hash": "aaf888f7489a2814ddb3096421dd7d94",
+    "semantic_hash": "aaf888f7489a2814ddb3096421dd7d94"
+  },
+  ".agents/teamwork/challenger_5_1/DISPATCH.md": {
+    "mtime": 1790388864.577576,
+    "ast_hash": "277220f3545ef4a122b88df36cd20fec",
+    "semantic_hash": "277220f3545ef4a122b88df36cd20fec"
+  },
+  ".agents/teamwork/challenger_5_1/handoff.md": {
+    "mtime": 1790389713.9701931,
+    "ast_hash": "e35c5cb0c570b27c6410d901c0b0cf95",
+    "semantic_hash": "e35c5cb0c570b27c6410d901c0b0cf95"
+  },
+  ".agents/teamwork/challenger_5_1/progress.md": {
+    "mtime": 1790389684.4673438,
+    "ast_hash": "3111ba78f6398a65ccc7a43332951638",
+    "semantic_hash": "3111ba78f6398a65ccc7a43332951638"
+  },
+  ".agents/teamwork/challenger_5_2/BRIEFING.md": {
+    "mtime": 1790389184.2989125,
+    "ast_hash": "381a4ccf5f71687193953a322f7e1cae",
+    "semantic_hash": "381a4ccf5f71687193953a322f7e1cae"
+  },
+  ".agents/teamwork/challenger_5_2/DISPATCH.md": {
+    "mtime": 1790388874.507524,
+    "ast_hash": "ec826333891e846fd6e55850be6550d0",
+    "semantic_hash": "ec826333891e846fd6e55850be6550d0"
+  },
+  ".agents/teamwork/challenger_5_2/handoff.md": {
+    "mtime": 1790389212.1797683,
+    "ast_hash": "02a57f102c842f5efc70c1f53cda5feb",
+    "semantic_hash": "02a57f102c842f5efc70c1f53cda5feb"
+  },
+  ".agents/teamwork/challenger_5_2/progress.md": {
+    "mtime": 1790389193.9558625,
+    "ast_hash": "27821c21b60634afc982c44c73d60a1b",
+    "semantic_hash": "27821c21b60634afc982c44c73d60a1b"
+  },
+  ".agents/teamwork/explorer_4_1/BRIEFING.md": {
+    "mtime": 1790350057.6084135,
+    "ast_hash": "b9ea032a2e81da7fba7f9bd377e0796f",
+    "semantic_hash": "b9ea032a2e81da7fba7f9bd377e0796f"
+  },
+  ".agents/teamwork/explorer_4_1/DISPATCH.md": {
+    "mtime": 1790349681.6975238,
+    "ast_hash": "8be695993b27b45fdc7373f3333136c0",
+    "semantic_hash": "8be695993b27b45fdc7373f3333136c0"
+  },
+  ".agents/teamwork/explorer_survey_2/handoff.md": {
+    "mtime": 1790308092.4560041,
+    "ast_hash": "fee66d1bf6565a96e4ac9f8943a8b0b7",
+    "semantic_hash": "fee66d1bf6565a96e4ac9f8943a8b0b7"
+  },
+  ".agents/teamwork/explorer_survey_2/progress.md": {
+    "mtime": 1790308099.9339972,
+    "ast_hash": "841f53598cf0ebc98749b947531352d0",
+    "semantic_hash": "841f53598cf0ebc98749b947531352d0"
+  },
+  ".agents/teamwork/explorer_survey_2/survey_r2_report.md": {
+    "mtime": 1790308069.8350258,
+    "ast_hash": "8b21a2c21c87d3f2e3024bef12b9de32",
+    "semantic_hash": "8b21a2c21c87d3f2e3024bef12b9de32"
+  },
+  ".agents/teamwork/explorer_survey_3/BRIEFING.md": {
+    "mtime": 1790307950.245156,
+    "ast_hash": "f5e680a18898e81b337aff3503af33bf",
+    "semantic_hash": "f5e680a18898e81b337aff3503af33bf"
+  },
+  ".agents/teamwork/explorer_survey_3/DISPATCH.md": {
+    "mtime": 1790307403.5277236,
+    "ast_hash": "a8033838c975b9bbf862454e2a8501ee",
+    "semantic_hash": "a8033838c975b9bbf862454e2a8501ee"
+  },
+  ".agents/teamwork/explorer_survey_3/handoff.md": {
+    "mtime": 1790307936.345173,
+    "ast_hash": "a867822281465f356a32d1f1527e025e",
+    "semantic_hash": "a867822281465f356a32d1f1527e025e"
+  },
+  ".agents/teamwork/explorer_survey_3/progress.md": {
+    "mtime": 1790307960.5701437,
+    "ast_hash": "fe6f44748b43d9b865213642a3154390",
+    "semantic_hash": "fe6f44748b43d9b865213642a3154390"
+  },
+  ".agents/teamwork/explorer_survey_3/survey_r3_report.md": {
+    "mtime": 1790307918.4711955,
+    "ast_hash": "f32d47f6636519246ec1ce4650fae1ab",
+    "semantic_hash": "f32d47f6636519246ec1ce4650fae1ab"
+  },
+  ".agents/teamwork/orchestrator_1/BRIEFING.md": {
+    "mtime": 1790308955.1045635,
+    "ast_hash": "613648cb130520507f37d2813ef8d746",
+    "semantic_hash": "613648cb130520507f37d2813ef8d746"
+  },
+  ".agents/teamwork/orchestrator_1/DISPATCH.md": {
+    "mtime": 1790307340.6476936,
+    "ast_hash": "38a6dd8d0b35cd63fbe1f9396886441d",
+    "semantic_hash": "38a6dd8d0b35cd63fbe1f9396886441d"
+  },
+  ".agents/teamwork/orchestrator_1/GATE_STATUS.md": {
+    "mtime": 1790308889.4565814,
+    "ast_hash": "01a75a4bd34d82b71e4241cbb8c94605",
+    "semantic_hash": "01a75a4bd34d82b71e4241cbb8c94605"
+  },
+  ".agents/teamwork/orchestrator_1/consolidated_code_review.md": {
+    "mtime": 1790328001.6747355,
+    "ast_hash": "5b4fbc7de12d5ac96aa939d41af8c898",
+    "semantic_hash": "5b4fbc7de12d5ac96aa939d41af8c898"
+  },
+  ".agents/teamwork/orchestrator_1/handoff.md": {
+    "mtime": 1790308974.7885582,
+    "ast_hash": "cdbc5a887fef460334215c120d24b904",
+    "semantic_hash": "cdbc5a887fef460334215c120d24b904"
+  },
+  ".agents/teamwork/orchestrator_1/progress.md": {
+    "mtime": 1790308962.4355614,
+    "ast_hash": "bdc531d719c45db53fea31eb47e9dd3e",
+    "semantic_hash": "bdc531d719c45db53fea31eb47e9dd3e"
+  },
+  ".agents/teamwork/orchestrator_2/BRIEFING.md": {
+    "mtime": 1790330185.2770207,
+    "ast_hash": "590a22c09df871f1f00480d216936182",
+    "semantic_hash": "590a22c09df871f1f00480d216936182"
+  },
+  ".agents/teamwork/orchestrator_2/DISPATCH.md": {
+    "mtime": 1790328400.4742057,
+    "ast_hash": "ef85974eac2705f547305514ce45a977",
+    "semantic_hash": "ef85974eac2705f547305514ce45a977"
+  },
+  ".agents/teamwork/orchestrator_2/GATE_STATUS.md": {
+    "mtime": 1790330177.4690444,
+    "ast_hash": "8549a76a200fa2c99b6997ad7c929933",
+    "semantic_hash": "8549a76a200fa2c99b6997ad7c929933"
+  },
+  ".agents/teamwork/orchestrator_2/context.md": {
+    "mtime": 1790328417.96301,
+    "ast_hash": "1187e9053a29e29fc810846da5800a09",
+    "semantic_hash": "1187e9053a29e29fc810846da5800a09"
+  },
+  ".agents/teamwork/orchestrator_2/plan.md": {
+    "mtime": 1790328426.17992,
+    "ast_hash": "37c152a31c7abd23809ccb795006a958",
+    "semantic_hash": "37c152a31c7abd23809ccb795006a958"
+  },
+  ".agents/teamwork/orchestrator_2/progress.md": {
+    "mtime": 1790330160.3220966,
+    "ast_hash": "5b2a1e81e9604fa38ae75b2c7ccdf386",
+    "semantic_hash": "5b2a1e81e9604fa38ae75b2c7ccdf386"
+  },
+  ".agents/teamwork/orchestrator_3/BRIEFING.md": {
+    "mtime": 1790345607.685634,
+    "ast_hash": "9d7e97f29fdae2cf2ad1105b6b0686de",
+    "semantic_hash": "9d7e97f29fdae2cf2ad1105b6b0686de"
+  },
+  ".agents/teamwork/orchestrator_3/DISPATCH.md": {
+    "mtime": 1790345518.5008075,
+    "ast_hash": "723c53fc0c8304ba0123a5878d410985",
+    "semantic_hash": "723c53fc0c8304ba0123a5878d410985"
+  },
+  ".agents/teamwork/reviewer_2/progress.md": {
+    "mtime": 1790330193.8899946,
+    "ast_hash": "9c41376760967d86e386c788a19876fe",
+    "semantic_hash": "9c41376760967d86e386c788a19876fe"
+  },
+  ".agents/teamwork/worker_1/handoff.md": {
+    "mtime": 1790330121.1032162,
+    "ast_hash": "e1a49e77deb7911d6d1fc0cff36d0c4a",
+    "semantic_hash": "e1a49e77deb7911d6d1fc0cff36d0c4a"
+  },
+  ".agents/teamwork/worker_4_2/handoff.md": {
+    "mtime": 1790362797.0019433,
+    "ast_hash": "ab8c94c42ce89c6c3d98b400d274537c",
+    "semantic_hash": "ab8c94c42ce89c6c3d98b400d274537c"
+  },
+  ".agents/teamwork/worker_5_1_gen2/handoff.md": {
+    "mtime": 1790374919.080111,
+    "ast_hash": "e29cd91e602fc3ad751432e5045666da",
+    "semantic_hash": "e29cd91e602fc3ad751432e5045666da"
+  },
+  ".agents/teamwork/worker_5_2/handoff.md": {
+    "mtime": 1790374362.154154,
+    "ast_hash": "38c6f21437678098d1b28b086b3c720e",
+    "semantic_hash": "38c6f21437678098d1b28b086b3c720e"
+  },
+  ".agents/teamwork/worker_5_3/BRIEFING.md": {
+    "mtime": 1790375062.7896304,
+    "ast_hash": "876d67d6a1f9c33601d3fef7686334f2",
+    "semantic_hash": "876d67d6a1f9c33601d3fef7686334f2"
+  },
+  ".agents/teamwork/worker_5_3/DISPATCH.md": {
+    "mtime": 1790374444.7407339,
+    "ast_hash": "3af5b157b3025b8cbb0a12a5abd30318",
+    "semantic_hash": "3af5b157b3025b8cbb0a12a5abd30318"
+  },
+  ".agents/teamwork/worker_5_3/handoff.md": {
+    "mtime": 1790375077.5844972,
+    "ast_hash": "0c85457e0e62d4a8c741eafaf9dfe0b3",
+    "semantic_hash": "0c85457e0e62d4a8c741eafaf9dfe0b3"
+  },
+  ".agents/teamwork/worker_5_3/progress.md": {
+    "mtime": 1790375068.3845797,
+    "ast_hash": "7643ef215aa0892ca7c4720f5cf9833f",
+    "semantic_hash": "7643ef215aa0892ca7c4720f5cf9833f"
+  },
+  "PLAN_ISSUES.md": {
+    "mtime": 1788166943.0282917,
+    "ast_hash": "7b58457f591999a14a143e71d83152b2",
+    "semantic_hash": "7b58457f591999a14a143e71d83152b2"
+  },
+  "PUBSPEC_SNIPPET.txt": {
+    "mtime": 1790585909.0,
+    "ast_hash": "9c10db1002b105ed8ef40851f9a815b7",
+    "semantic_hash": "9c10db1002b105ed8ef40851f9a815b7"
+  },
+  "README.md": {
+    "mtime": 1790677689.4879277,
+    "ast_hash": "cd48a9ad78288a48801c3903ff3e4155",
+    "semantic_hash": "cd48a9ad78288a48801c3903ff3e4155"
+  },
+  "SWORDFORGE_AGENT_GUIDELINES.md": {
+    "mtime": 1790626241.7328987,
+    "ast_hash": "729196b098fccdfbcc98a7683f91ab32",
+    "semantic_hash": "729196b098fccdfbcc98a7683f91ab32"
+  },
+  "analysis_options.yaml": {
+    "mtime": 1787013583.4041345,
+    "ast_hash": "30c5ef1420610599bbf1887d40787fe4",
+    "semantic_hash": "30c5ef1420610599bbf1887d40787fe4"
+  },
+  "docs/APP_ANALYSIS_REPORT.md": {
+    "mtime": 1788085261.1821423,
+    "ast_hash": "5a6a86ce00a797bffe17ce663308dea8",
+    "semantic_hash": "5a6a86ce00a797bffe17ce663308dea8"
+  },
+  "docs/PRODUCTION_READINESS_REV2.md": {
+    "mtime": 1789321399.2423131,
+    "ast_hash": "a46c6e53623cf4221406ba9e3b8cb40e",
+    "semantic_hash": "a46c6e53623cf4221406ba9e3b8cb40e"
+  },
+  "docs/PRODUCTION_READINESS_REV3.md": {
+    "mtime": 1789249898.2688408,
+    "ast_hash": "8f0d82557b1985b601467851ad4966df",
+    "semantic_hash": "8f0d82557b1985b601467851ad4966df"
+  },
+  "docs/REPLACEMENT_GAP_REPORT.md": {
+    "mtime": 1788951047.17641,
+    "ast_hash": "0f3cfb3895fe7decd9d6ca480fc5f56f",
+    "semantic_hash": "0f3cfb3895fe7decd9d6ca480fc5f56f"
+  },
+  "docs/REV1.3_STATUS_REPORT.md": {
+    "mtime": 1789073978.872469,
+    "ast_hash": "1570f0286024ee0d54c1d03f2c242e02",
+    "semantic_hash": "1570f0286024ee0d54c1d03f2c242e02"
+  },
+  "docs/baas_deployment_plan.md": {
+    "mtime": 1790374386.0124164,
+    "ast_hash": "a51691d5f83fe74dbf31f6ebe65ebc16",
+    "semantic_hash": "a51691d5f83fe74dbf31f6ebe65ebc16"
+  },
+  "docs/monetization.md": {
+    "mtime": 1787106421.2471197,
+    "ast_hash": "aa0bc8f479bb74c207402d62608014d9",
+    "semantic_hash": "aa0bc8f479bb74c207402d62608014d9"
+  },
+  "flutter_launcher_icons.yaml": {
+    "mtime": 1790606839.2425613,
+    "ast_hash": "8aab01f78f95d660dee11ba9032a04fc",
+    "semantic_hash": "8aab01f78f95d660dee11ba9032a04fc"
+  },
+  "path.md": {
+    "mtime": 1787004771.3544593,
+    "ast_hash": "2cfee1261ce6cc08b04817ba0e8af9bc",
+    "semantic_hash": "2cfee1261ce6cc08b04817ba0e8af9bc"
+  },
+  "plan.md": {
+    "mtime": 1788301289.6357923,
+    "ast_hash": "86deb91a0b04832c50c3fdaaf96c0453",
+    "semantic_hash": "86deb91a0b04832c50c3fdaaf96c0453"
+  },
+  "problems.txt": {
+    "mtime": 1788165559.4259932,
+    "ast_hash": "46f2105c5bf3845a7a0d6b0226506751",
+    "semantic_hash": "46f2105c5bf3845a7a0d6b0226506751"
+  },
+  "pubspec.yaml": {
+    "mtime": 1790629150.6781993,
+    "ast_hash": "74580aba674556f6a06e6292aeaf9e9e",
+    "semantic_hash": "74580aba674556f6a06e6292aeaf9e9e"
+  },
+  "readme.md": {
+    "mtime": 1787092255.3536131,
+    "ast_hash": "de2716a78506b330846702f4fc2aa483",
+    "semantic_hash": "de2716a78506b330846702f4fc2aa483"
+  },
+  "tree.txt": {
+    "mtime": 1790677339.934048,
+    "ast_hash": "ddf835d5e9a92b745f62bf3e0b58dda2",
+    "semantic_hash": "ddf835d5e9a92b745f62bf3e0b58dda2"
+  }
+}

@@ -1,0 +1,1162 @@
+{
+  "nodes": [
+    {
+      "id": "plan_issues",
+      "label": "10-Issue Fix Plan (PLAN_ISSUES.md)",
+      "file_type": "document",
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "plan_issues_issue_1_document_conversion",
+      "label": "Issue 1: Document Conversion Button Missing for PDFs",
+      "file_type": "rationale",
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "plan_issues_issue_2_terminal_not_working",
+      "label": "Issue 2: Terminal Not Working",
+      "file_type": "rationale",
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "plan_issues_issue_3_recent_preview_too_small",
+      "label": "Issue 3: Recent Files Preview Tab Too Small",
+      "file_type": "rationale",
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "plan_issues_issue_4_permission_denied_scoped_storage",
+      "label": "Issue 4: Permission Denied (Scoped Storage)",
+      "file_type": "rationale",
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "plan_issues_issue_5_edit_image_slow_broken",
+      "label": "Issue 5: Edit Image Slow/Broken",
+      "file_type": "rationale",
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "plan_issues_issue_6_qr_code_button",
+      "label": "Issue 6: Show QR Code Button Doesn't Work",
+      "file_type": "rationale",
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "plan_issues_issue_7_pdf_opens_like_music_player",
+      "label": "Issue 7: PDF Opens Like Music Player — Should Open in Preview",
+      "file_type": "rationale",
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "plan_issues_issue_8_app_analyzer_uninstall_stop_process",
+      "label": "Issue 8: App Analyzer Uninstall/Stop/Process",
+      "file_type": "rationale",
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "plan_issues_issue_9_bluetooth_sharing",
+      "label": "Issue 9: Bluetooth Sharing",
+      "file_type": "rationale",
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "plan_issues_issue_10_terminal_package_install",
+      "label": "Issue 10: Terminal Package Install",
+      "file_type": "rationale",
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "pubspec_snippet",
+      "label": "PUBSPEC_SNIPPET.txt — Flutter Assets Addition",
+      "file_type": "document",
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PUBSPEC_SNIPPET.txt",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_swordforge_project",
+      "label": "README.md — SwordForge Project Overview",
+      "file_type": "document",
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "swordforge_agent_guidelines",
+      "label": "SWORDFORGE_AGENT_GUIDELINES.md — Agent Context & Constraints",
+      "file_type": "document",
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/SWORDFORGE_AGENT_GUIDELINES.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "analysis_options_yaml",
+      "label": "analysis_options.yaml — Dart Lint Configuration",
+      "file_type": "code",
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/analysis_options.yaml",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "flutter_launcher_icons_yaml",
+      "label": "flutter_launcher_icons.yaml — Adaptive Icon Config",
+      "file_type": "code",
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/flutter_launcher_icons.yaml",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "path_md",
+      "label": "path.md — Project Structure Map",
+      "file_type": "document",
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/path.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "plan_md",
+      "label": "plan.md — Cross-Platform Rebuild Roadmap",
+      "file_type": "document",
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/plan.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "problems_txt",
+      "label": "problems.txt — User Bug Reports",
+      "file_type": "document",
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/problems.txt",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "pubspec_main_yaml",
+      "label": "pubspec.yaml — Flutter Dependencies & Config",
+      "file_type": "code",
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/pubspec.yaml",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_md",
+      "label": "readme.md — User Documentation (Cross-Platform)",
+      "file_type": "document",
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/readme.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "tree_txt",
+      "label": "tree.txt — Repository File Tree",
+      "file_type": "document",
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/tree.txt",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "plan_issues",
+      "target": "plan_issues_issue_1_document_conversion",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_issues",
+      "target": "plan_issues_issue_2_terminal_not_working",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_issues",
+      "target": "plan_issues_issue_3_recent_preview_too_small",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_issues",
+      "target": "plan_issues_issue_4_permission_denied_scoped_storage",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_issues",
+      "target": "plan_issues_issue_5_edit_image_slow_broken",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_issues",
+      "target": "plan_issues_issue_6_qr_code_button",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_issues",
+      "target": "plan_issues_issue_7_pdf_opens_like_music_player",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_issues",
+      "target": "plan_issues_issue_8_app_analyzer_uninstall_stop_process",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_issues",
+      "target": "plan_issues_issue_9_bluetooth_sharing",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_issues",
+      "target": "plan_issues_issue_10_terminal_package_install",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_issues_issue_1_document_conversion",
+      "target": "doc_converter_dart",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_issues_issue_2_terminal_not_working",
+      "target": "terminal_screen_dart",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_issues_issue_3_recent_preview_too_small",
+      "target": "recent_files_screen_dart",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_issues_issue_4_permission_denied_scoped_storage",
+      "target": "app_paths_dart",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_issues_issue_5_edit_image_slow_broken",
+      "target": "photo_editor_screen_dart",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_issues_issue_6_qr_code_button",
+      "target": "main_activity_kt",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_issues_issue_6_qr_code_button",
+      "target": "android_manifest_xml",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_issues_issue_7_pdf_opens_like_music_player",
+      "target": "file_browser_dart",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_issues_issue_8_app_analyzer_uninstall_stop_process",
+      "target": "app_analyzer_screen_dart",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_issues_issue_9_bluetooth_sharing",
+      "target": "bluetooth_share_service_kt",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_issues_issue_9_bluetooth_sharing",
+      "target": "bt_permissions_dart",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_issues_issue_10_terminal_package_install",
+      "target": "terminal_screen_dart",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "pubspec_snippet",
+      "target": "pubspec_main_yaml",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PUBSPEC_SNIPPET.txt",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "pubspec_snippet",
+      "target": "flutter_assets_bundle",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PUBSPEC_SNIPPET.txt",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "readme_swordforge_project",
+      "target": "swordforge_agent_guidelines",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "readme_swordforge_project",
+      "target": "firebase_auth_integration",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "readme_swordforge_project",
+      "target": "google_sign_in",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "readme_swordforge_project",
+      "target": "sha_fingerprint_management",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "swordforge_agent_guidelines",
+      "target": "firebase_auth_integration",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/SWORDFORGE_AGENT_GUIDELINES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "swordforge_agent_guidelines",
+      "target": "google_sign_in",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/SWORDFORGE_AGENT_GUIDELINES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "swordforge_agent_guidelines",
+      "target": "points_service_economy",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/SWORDFORGE_AGENT_GUIDELINES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "swordforge_agent_guidelines",
+      "target": "admob_monetization",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/SWORDFORGE_AGENT_GUIDELINES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "swordforge_agent_guidelines",
+      "target": "web_share_server_dart",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/SWORDFORGE_AGENT_GUIDELINES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "swordforge_agent_guidelines",
+      "target": "dlna_cast_service_dart",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/SWORDFORGE_AGENT_GUIDELINES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "swordforge_agent_guidelines",
+      "target": "ocr_service_dart",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/SWORDFORGE_AGENT_GUIDELINES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "swordforge_agent_guidelines",
+      "target": "material_you_dynamic_color",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/SWORDFORGE_AGENT_GUIDELINES.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "analysis_options_yaml",
+      "target": "dart_lint_rules",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/analysis_options.yaml",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "analysis_options_yaml",
+      "target": "flutter_lints",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/analysis_options.yaml",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "flutter_launcher_icons_yaml",
+      "target": "adaptive_icon_configuration",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/flutter_launcher_icons.yaml",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "flutter_launcher_icons_yaml",
+      "target": "launcher_icon_asset",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/flutter_launcher_icons.yaml",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "path_md",
+      "target": "main_activity_kt",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/path.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "path_md",
+      "target": "web_share_server_dart",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/path.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "path_md",
+      "target": "rfcomm_bluetooth_protocol",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/path.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "path_md",
+      "target": "linux_host_bridge",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/path.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_md",
+      "target": "plan_issues",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/plan.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_md",
+      "target": "phase_10_terminal_termux",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/plan.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_md",
+      "target": "termux_integration_strategy",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/plan.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_md",
+      "target": "conversion_tool_port",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/plan.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_md",
+      "target": "pdf_to_docx_relayout",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/plan.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_md",
+      "target": "phase_9_ux_parity",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/plan.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_md",
+      "target": "batch_rename_dialog",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/plan.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_md",
+      "target": "archive_service_tar_xz_bz2",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/plan.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_md",
+      "target": "share_service_method_channel",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/plan.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_md",
+      "target": "multi_item_clipboard",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/plan.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_md",
+      "target": "selection_size_recursive_sum",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/plan.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_md",
+      "target": "navigation_history_back_forward",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/plan.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "plan_md",
+      "target": "bookmarks_service",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/plan.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "problems_txt",
+      "target": "plan_issues",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/problems.txt",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "problems_txt",
+      "target": "scan_document_save_location",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/problems.txt",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "problems_txt",
+      "target": "cast_feature_nonfunctional",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/problems.txt",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "problems_txt",
+      "target": "app_analyzer_insufficient",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/problems.txt",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "problems_txt",
+      "target": "ftp_server_lan_section",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/problems.txt",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "problems_txt",
+      "target": "theme_change_bugs",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/problems.txt",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "problems_txt",
+      "target": "grid_view_overflow",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/problems.txt",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "problems_txt",
+      "target": "terminal_not_working",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/problems.txt",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "problems_txt",
+      "target": "opendrive_cloud_storage",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/problems.txt",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "problems_txt",
+      "target": "photo_editing_features",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/problems.txt",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "problems_txt",
+      "target": "qr_code_opening_fails",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/problems.txt",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "problems_txt",
+      "target": "pdf_conversion_missing",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/problems.txt",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "problems_txt",
+      "target": "bluetooth_share_crash",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/problems.txt",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "problems_txt",
+      "target": "document_preview_as_image",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/problems.txt",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "problems_txt",
+      "target": "app_analyzer_limit_50",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/problems.txt",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "problems_txt",
+      "target": "text_file_save_location",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/problems.txt",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "problems_txt",
+      "target": "folder_graph_interactivity",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/problems.txt",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "problems_txt",
+      "target": "root_mode_restrictions",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.7,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/problems.txt",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "problems_txt",
+      "target": "video_thumbnail_preview",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/problems.txt",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "pubspec_main_yaml",
+      "target": "flutter_sdk_dependency",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/pubspec.yaml",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "pubspec_main_yaml",
+      "target": "firebase_core_dependency",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/pubspec.yaml",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "pubspec_main_yaml",
+      "target": "media_kit_video_dependency",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/pubspec.yaml",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "pubspec_main_yaml",
+      "target": "google_mlkit_document_scanner",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/pubspec.yaml",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "pubspec_main_yaml",
+      "target": "permission_handler_dependency",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/pubspec.yaml",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "pubspec_main_yaml",
+      "target": "google_mobile_ads_dependency",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/pubspec.yaml",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "readme_md",
+      "target": "cross_platform_flutter",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/readme.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "readme_md",
+      "target": "one_dark_theme",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/readme.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "readme_md",
+      "target": "lan_web_sharing",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/readme.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "readme_md",
+      "target": "bluetooth_file_sharing",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/readme.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "readme_md",
+      "target": "pdf_previews_pdfx",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/readme.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "readme_md",
+      "target": "interactive_folder_graph",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/readme.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "readme_md",
+      "target": "material_you_dynamic_color",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.7,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/readme.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "fix_plan_issue_nodes",
+      "label": "10-Issue Fix Plan Nodes",
+      "nodes": [
+        "plan_issues_issue_1_document_conversion",
+        "plan_issues_issue_2_terminal_not_working",
+        "plan_issues_issue_3_recent_preview_too_small",
+        "plan_issues_issue_4_permission_denied_scoped_storage",
+        "plan_issues_issue_5_edit_image_slow_broken",
+        "plan_issues_issue_6_qr_code_button",
+        "plan_issues_issue_7_pdf_opens_like_music_player",
+        "plan_issues_issue_8_app_analyzer_uninstall_stop_process",
+        "plan_issues_issue_9_bluetooth_sharing",
+        "plan_issues_issue_10_terminal_package_install"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/sword/Documents/android/SwordFM_Android_V1/PLAN_ISSUES.md"
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0
+}

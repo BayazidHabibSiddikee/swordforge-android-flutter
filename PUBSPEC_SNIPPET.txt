@@ -1,0 +1,5 @@
+# pubspec.yaml -> under the existing `flutter:` section
+flutter:
+  assets:
+    - assets/tessdata_config.json
+    - assets/tessdata/

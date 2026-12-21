@@ -1,0 +1,6 @@
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "/home/sword/Downloads/ChatGPT Image Sep 28, 2026, 04_31_36 PM.png"
+  adaptive_icon_background: "#FFFFFF" # Or we can use the image itself
+  adaptive_icon_foreground: "/home/sword/Downloads/ChatGPT Image Sep 28, 2026, 04_31_36 PM.png"

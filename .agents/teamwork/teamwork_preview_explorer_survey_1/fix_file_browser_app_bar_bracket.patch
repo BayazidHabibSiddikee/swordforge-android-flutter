@@ -1,0 +1,10 @@
+--- a/lib/widgets/file_browser/file_browser_app_bar.dart
++++ b/lib/widgets/file_browser/file_browser_app_bar.dart
+@@ -166,6 +166,7 @@ class FileBrowserAppBar extends StatelessWidget {
+                     operations.sharePaths(context, controller.actionPaths),
+                 tooltip: 'Share…',
+               ),
++                ],
+                 ],
+               ),
+             ),

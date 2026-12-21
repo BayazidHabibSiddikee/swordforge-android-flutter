@@ -1,0 +1,76 @@
+{
+  "schema_version": "ecc.agent-architecture-audit.report.v1",
+  "executive_verdict": {
+    "overall_health": "high_risk",
+    "primary_failure_mode": "Wrapper Regression (Multi-Account Cloud Storage Abstraction Failure)",
+    "most_urgent_fix": "Hardcode Client ID, remove google_sign_in dependency, and migrate GoogleDriveService to use CloudAccountManager."
+  },
+  "scope": {
+    "target_name": "SwordFM Cloud Authentication Wrapper",
+    "model_stack": ["Google OAuth PKCE", "Flutter Secure Storage"],
+    "layers_to_audit": [
+      "Tool selection (Cloud Provider Switching)",
+      "Tool interpretation (OAuth Token Handling)",
+      "Hidden repair loops (Silent Token Refresh)",
+      "Persistence (Credential Storage)"
+    ]
+  },
+  "findings": [
+    {
+      "severity": "critical",
+      "title": "OAuth Request Execution Failure (Missing Client ID)",
+      "mechanism": "The UI wrapper failed to inject the required OAuth client ID from google-services.json into the manual POC screen.",
+      "source_layer": "Tool interpretation",
+      "root_cause": "The previous agent designed a manual input field for Client ID instead of reading it from the project's config, resulting in empty/invalid OAuth requests.",
+      "evidence_refs": [
+        "lib/services/google_oauth_service.dart:45"
+      ],
+      "confidence": 1.0,
+      "recommended_fix": "Hardcode the Client ID from `google-services.json` directly into `GoogleOAuthService` to remove the UI configuration bottleneck."
+    },
+    {
+      "severity": "high",
+      "title": "Stale State in CloudBrowserScreen",
+      "mechanism": "The main UI retains the old singleton `google_sign_in` architecture while the new multi-account logic sits unused in a Developer POC.",
+      "source_layer": "Platform rendering",
+      "root_cause": "The CloudBrowserScreen was never wired up to the `CloudAccountManager` or `GoogleDriveService` refactor.",
+      "evidence_refs": [
+        "lib/screens/cloud_browser_screen.dart:57"
+      ],
+      "confidence": 1.0,
+      "recommended_fix": "Wire `CloudBrowserScreen` to read from `CloudAccountManager.activeAccount`."
+    },
+    {
+      "severity": "high",
+      "title": "Singleton Dependency Collision",
+      "mechanism": "GoogleDriveService maintains a singleton design using `google_sign_in`, preventing concurrent multi-account usage.",
+      "source_layer": "Session history",
+      "root_cause": "The `GoogleDriveService` class relies on a global `GoogleSignIn` state.",
+      "evidence_refs": [
+        "lib/services/google_drive_service.dart"
+      ],
+      "confidence": 1.0,
+      "recommended_fix": "Refactor `GoogleDriveService` to accept `accountId` and fetch the appropriate `AuthClient` from `GoogleOAuthService` using `CredentialStore`."
+    }
+  ],
+  "ordered_fix_plan": [
+    {
+      "order": 1,
+      "goal": "Hardcode OAuth Client ID",
+      "why_now": "Unblocks authentication immediately without requiring user input.",
+      "expected_effect": "Eliminates the Error 400 'Missing parameter: client_id'."
+    },
+    {
+      "order": 2,
+      "goal": "Refactor GoogleDriveService to use CloudAccountManager",
+      "why_now": "Removes the `google_sign_in` bottleneck blocking multi-account.",
+      "expected_effect": "Allows the Drive API to authenticate on behalf of specific, isolated cloud accounts."
+    },
+    {
+      "order": 3,
+      "goal": "Wire CloudBrowserScreen to Account Switcher",
+      "why_now": "Exposes the new architecture to the user interface.",
+      "expected_effect": "The user will see the multi-account feature working in the main app."
+    }
+  ]
+}

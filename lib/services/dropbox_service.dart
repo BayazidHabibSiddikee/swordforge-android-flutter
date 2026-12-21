@@ -1,0 +1,508 @@
+import 'dart:async';
+import 'dart:convert';
+import 'dart:io';
+import 'dart:math';
+import 'package:flutter/foundation.dart';
+import 'package:dio/dio.dart';
+import 'package:url_launcher/url_launcher.dart';
+import 'package:flutter_secure_storage/flutter_secure_storage.dart';
+import 'google_drive_service.dart' show CloudFile;
+
+/// Dropbox service — direct REST API via Dio, no SDK dependency.
+///
+/// Uses OAuth2 PKCE-style flow with a localhost loopback redirect URI.
+/// Dropbox's policy requires `https://` or `http://localhost` redirect URIs;
+/// custom-scheme redirects (e.g. `storagesfm://`) are no longer accepted.
+///
+/// Flow:
+///  1. Bind a temporary [HttpServer] on a random free local port.
+///  2. Open the Dropbox authorize URL in an external browser with
+///     `redirect_uri=http://localhost:PORT`.
+///  3. Dropbox redirects back to the loopback server with the auth code.
+///  4. The loopback server responds with a friendly "you may close this tab"
+///     page, then shuts itself down.
+///  5. Exchange the code (passing the same redirect_uri) for access + refresh
+///     tokens and persist them securely.
+class DropboxService {
+  static final DropboxService _instance = DropboxService._internal();
+  factory DropboxService() => _instance;
+  DropboxService._internal();
+
+  static const _kAppKeyKey = 'swordfm_dropbox_app_key';
+  static const _kAppSecretKey = 'swordfm_dropbox_app_secret';
+  static const _kAccessTokenKey = 'swordfm_dropbox_access_token';
+  static const _kRefreshTokenKey = 'swordfm_dropbox_refresh_token';
+  static const _kExpiryMsKey = 'swordfm_dropbox_token_expiry_ms';
+  static const _kAccountInfoKey = 'swordfm_dropbox_account_info';
+
+  final FlutterSecureStorage _secureStorage = const FlutterSecureStorage();
+  final Dio _dio = Dio(
+    BaseOptions(
+      baseUrl: 'https://api.dropboxapi.com/2',
+      contentType: 'application/json',
+    ),
+  );
+
+  /// Overrides the HTTP transport used by [_dio].
+  ///
+  /// Exists so tests can serve canned Dropbox API responses instead of making
+  /// real network calls (the field itself is private and final, so the adapter
+  /// cannot be swapped from outside).
+  @visibleForTesting
+  set httpClientAdapter(HttpClientAdapter adapter) {
+    _dio.httpClientAdapter = adapter;
+  }
+
+  final String _appKey = const String.fromEnvironment('DROPBOX_KEY');
+  final String _appSecret = const String.fromEnvironment('DROPBOX_SECRET');
+  String? _accessToken;
+  String? _refreshToken;
+  int? _tokenExpiryMs;
+  Map<String, dynamic>? _accountInfo;
+  bool _isConnected = false;
+
+  bool get isConnected => _isConnected;
+  String? get savedAppKey => _appKey;
+  String? get accountEmail => _accountInfo?['email'] as String?;
+  String? get accountName => _accountInfo?['display_name'] as String?;
+
+  // ── Config persistence ───────────────────────────────────────────────
+
+  Future<void> loadConfig() async {
+    _accessToken = await _secureStorage.read(key: _kAccessTokenKey);
+    _refreshToken = await _secureStorage.read(key: _kRefreshTokenKey);
+    final expiryStr = await _secureStorage.read(key: _kExpiryMsKey);
+    if (expiryStr != null) _tokenExpiryMs = int.tryParse(expiryStr);
+    final acctJson = await _secureStorage.read(key: _kAccountInfoKey);
+    if (acctJson != null) {
+      try {
+        _accountInfo = json.decode(acctJson) as Map<String, dynamic>;
+      } catch (_) {}
+    }
+
+    if (_accessToken != null && _tokenExpiryMs != null) {
+      if (DateTime.now().millisecondsSinceEpoch < _tokenExpiryMs!) {
+        _isConnected = true;
+      } else if (_refreshToken != null) {
+        await _refreshAccessToken();
+      }
+    }
+  }
+
+  Future<void> clearConfig() async {
+    _accessToken = null;
+    _refreshToken = null;
+    _tokenExpiryMs = null;
+    _isConnected = false;
+    _accountInfo = null;
+    await _secureStorage.delete(key: _kAppKeyKey);
+    await _secureStorage.delete(key: _kAppSecretKey);
+    await _secureStorage.delete(key: _kAccessTokenKey);
+    await _secureStorage.delete(key: _kRefreshTokenKey);
+    await _secureStorage.delete(key: _kExpiryMsKey);
+    await _secureStorage.delete(key: _kAccountInfoKey);
+  }
+
+  // ── OAuth flow (localhost loopback) ──────────────────────────────────
+
+  /// Starts the Dropbox OAuth flow using a localhost loopback redirect URI.
+  ///
+  /// Opens the Dropbox authorize page in an external browser, waits for the
+  /// callback on a temporary local HTTP server, and exchanges the code for
+  /// tokens. Returns `true` on success.
+  Future<bool> connect() async {
+    if (_appKey.isEmpty) return false;
+
+    // ── Step 1: bind a free local port ──────────────────────────────
+    HttpServer? server;
+    int port;
+    try {
+      server = await HttpServer.bind(InternetAddress.loopbackIPv4, 0);
+      port = server.port;
+    } catch (e) {
+      debugPrint('Dropbox: failed to bind loopback server — $e');
+      return false;
+    }
+
+    final redirectUri = 'http://localhost:$port';
+    final state = _randomHex(16);
+
+    // ── Step 2: open browser ─────────────────────────────────────────
+    final authUrl = Uri.parse(
+      'https://www.dropbox.com/oauth2/authorize'
+      '?client_id=$_appKey'
+      '&response_type=code'
+      '&token_access_type=offline'
+      '&state=$state'
+      '&redirect_uri=${Uri.encodeComponent(redirectUri)}',
+    );
+
+    try {
+      if (!await launchUrl(authUrl, mode: LaunchMode.externalApplication)) {
+        await server.close(force: true);
+        return false;
+      }
+    } catch (e) {
+      debugPrint('Dropbox: could not launch browser — $e');
+      await server.close(force: true);
+      return false;
+    }
+
+    // ── Step 3: wait for the loopback callback ───────────────────────
+    String? code;
+    try {
+      // Give the user up to 5 minutes to complete the browser flow
+      final request = await server.first.timeout(const Duration(minutes: 5));
+
+      final params = request.uri.queryParameters;
+      code = params['code'];
+      final returnedState = params['state'];
+      final error = params['error'];
+
+      // Serve a friendly close-the-tab page
+      final body = error != null
+          ? '<html><body style="font-family:sans-serif;text-align:center;margin-top:60px">'
+              '<h2>❌ Dropbox Authorization Failed</h2>'
+              '<p>$error — ${params['error_description'] ?? ''}</p>'
+              '<p>You may close this tab and return to SwordForge.</p>'
+              '</body></html>'
+          : '<html><body style="font-family:sans-serif;text-align:center;margin-top:60px">'
+              '<h2>✅ Connected to Dropbox</h2>'
+              '<p>You may close this tab and return to SwordForge.</p>'
+              '</body></html>';
+      request.response
+        ..statusCode = 200
+        ..headers.contentType = ContentType.html
+        ..write(body);
+      await request.response.close();
+
+      if (error != null || code == null || returnedState != state) {
+        debugPrint('Dropbox OAuth callback error: error=$error state_match=${returnedState == state}');
+        return false;
+      }
+    } on TimeoutException {
+      debugPrint('Dropbox: loopback server timed out waiting for callback');
+      return false;
+    } catch (e) {
+      debugPrint('Dropbox: loopback server error — $e');
+      return false;
+    } finally {
+      await server.close(force: true);
+    }
+
+    // ── Step 4: exchange code for tokens ────────────────────────────
+    return _exchangeCode(code, redirectUri);
+  }
+
+  /// [handleRedirect] kept for backwards-compatibility but is no longer called
+  /// in the localhost loopback flow. Safe to remove once sure no other caller.
+  Future<bool> handleRedirect(Uri uri) async {
+    final error = uri.queryParameters['error'];
+    if (error != null) {
+      debugPrint(
+        'Dropbox OAuth error: $error — ${uri.queryParameters['error_description']}',
+      );
+      return false;
+    }
+    final code = uri.queryParameters['code'];
+    if (code == null || code.isEmpty) return false;
+    // Fallback: no redirect_uri known at this point — will likely fail if
+    // the Dropbox app still has the old custom scheme registered.
+    return _exchangeCode(code, '');
+  }
+
+  Future<bool> _exchangeCode(String code, String redirectUri) async {
+    if (_appKey.isEmpty || _appSecret.isEmpty) return false;
+    try {
+      final resp = await _dio.post<Map<String, dynamic>>(
+        'https://api.dropbox.com/oauth2/token',
+        data: FormData.fromMap({
+          'code': code,
+          'grant_type': 'authorization_code',
+          'client_id': _appKey,
+          'client_secret': _appSecret,
+          if (redirectUri.isNotEmpty) 'redirect_uri': redirectUri,
+        }),
+      );
+
+      if (resp.statusCode != 200 || resp.data == null) {
+        debugPrint('Dropbox token exchange failed with status ${resp.statusCode}');
+        return false;
+      }
+
+      final data = resp.data!;
+      _accessToken = data['access_token'] as String?;
+      _refreshToken = data['refresh_token'] as String?;
+      final expiresIn = (data['expires_in'] as num?)?.toInt() ?? 14400;
+      _tokenExpiryMs = DateTime.now().millisecondsSinceEpoch + expiresIn * 1000;
+      _isConnected = true;
+
+      await _persistTokens();
+      return true;
+    } catch (e) {
+      debugPrint('Dropbox _exchangeCode error: $e');
+      return false;
+    }
+  }
+
+  Future<bool> _refreshAccessToken() async {
+    if (_refreshToken == null) {
+      return false;
+    }
+    try {
+      final resp = await _dio.post<Map<String, dynamic>>(
+        'https://api.dropbox.com/oauth2/token',
+        data: FormData.fromMap({
+          'grant_type': 'refresh_token',
+          'refresh_token': _refreshToken!,
+          'client_id': _appKey,
+          'client_secret': _appSecret,
+        }),
+      );
+      if (resp.statusCode != 200 || resp.data == null) return false;
+
+      final data = resp.data!;
+      _accessToken = data['access_token'] as String?;
+      final expiresIn = (data['expires_in'] as num?)?.toInt() ?? 14400;
+      _tokenExpiryMs = DateTime.now().millisecondsSinceEpoch + expiresIn * 1000;
+      _isConnected = true;
+      await _persistTokens();
+      return true;
+    } catch (e) {
+      debugPrint('Dropbox _refreshAccessToken error: $e');
+      _isConnected = false;
+      return false;
+    }
+  }
+
+  Future<void> _persistTokens() async {
+    if (_accessToken != null) {
+      await _secureStorage.write(key: _kAccessTokenKey, value: _accessToken!);
+    }
+    if (_refreshToken != null) {
+      await _secureStorage.write(key: _kRefreshTokenKey, value: _refreshToken!);
+    }
+    if (_tokenExpiryMs != null) {
+      await _secureStorage.write(
+        key: _kExpiryMsKey,
+        value: _tokenExpiryMs.toString(),
+      );
+    }
+  }
+
+  Future<bool> _ensureToken() async {
+    if (_accessToken == null) return false;
+    if (_tokenExpiryMs != null &&
+        DateTime.now().millisecondsSinceEpoch >= _tokenExpiryMs!) {
+      return await _refreshAccessToken();
+    }
+    return true;
+  }
+
+  // ── API helpers ──────────────────────────────────────────────────────
+
+  Future<T?> _apiPost<T>(String endpoint, {Map<String, dynamic>? body}) async {
+    if (!await _ensureToken()) return null;
+    try {
+      final resp = await _dio.post<T>(
+        '/$endpoint',
+        data: body != null ? json.encode(body) : null,
+        options: Options(headers: {'Authorization': 'Bearer $_accessToken'}),
+      );
+      if (resp.statusCode == 200) {
+        return resp.data;
+      } else if (resp.statusCode == 401) {
+        if (await _refreshAccessToken()) {
+          return await _apiPost<T>(endpoint, body: body);
+        }
+      }
+      debugPrint(
+        'Dropbox API error ($endpoint): ${resp.statusCode}',
+      );
+      return null;
+    } catch (e) {
+      debugPrint('Dropbox _apiPost error: $e');
+      return null;
+    }
+  }
+
+  // ── Public file operations ───────────────────────────────────────────
+
+  Future<List<CloudFile>> listFolder({String? path}) async {
+    final folderPath = path ?? '';
+    final result = await _apiPost<Map<String, dynamic>>(
+      'files/list_folder',
+      body: {
+        'path': folderPath,
+        'recursive': false,
+        'include_media_info': true,
+        'include_deleted': false,
+        'include_hidden': false,
+      },
+    );
+    if (result == null) return [];
+
+    final entries = result['entries'] as List? ?? [];
+    return entries.map((e) {
+      final tag = e['.tag'] as String? ?? 'file';
+      return CloudFile(
+        id: (e['id'] ?? '').toString(),
+        name: (e['name'] ?? 'Unknown').toString(),
+        isDirectory: tag == 'folder',
+        size: (e['size'] as num?)?.toInt() ?? 0,
+        modifiedTime: e['server_modified'] != null
+            ? DateTime.tryParse(e['server_modified'].toString())
+            : null,
+        mimeType: tag == 'folder'
+            ? 'application/directory'
+            : (e['content_type'] as String? ?? 'application/octet-stream'),
+        parentPath: folderPath.isEmpty ? '/' : folderPath,
+      );
+    }).toList();
+  }
+
+  Future<String?> createFolder(String name, {String parentPath = ''}) async {
+    final fullPath = parentPath.isEmpty ? '/$name' : '$parentPath/$name';
+    final result = await _apiPost<Map<String, dynamic>>(
+      'files/create_folder_v2',
+      body: {'path': fullPath},
+    );
+    if (result != null) {
+      final metadata = result['metadata'] as Map<String, dynamic>?;
+      return metadata?['path_display'] as String? ?? fullPath;
+    }
+    return null;
+  }
+
+  Future<bool> delete(String path) async {
+    final result = await _apiPost<Map<String, dynamic>>('files/delete_v2', body: {'path': path});
+    return result != null;
+  }
+
+  Future<bool> rename(String fromPath, String toPath) async {
+    final result = await _apiPost<Map<String, dynamic>>(
+      'files/move_v2',
+      body: {
+        'from_path': fromPath,
+        'to_path': toPath,
+        'allow_shared_folder': true,
+        'autorename': false,
+      },
+    );
+    return result != null;
+  }
+
+  Future<String?> getTemporaryLink(String path) async {
+    final result = await _apiPost<Map<String, dynamic>>(
+      'files/get_temporary_link',
+      body: {'path': path},
+    );
+    return result?['link'] as String?;
+  }
+
+  Future<Map<String, dynamic>?> getAccountInfo() async {
+    if (_accountInfo != null) return _accountInfo;
+    final result = await _apiPost<Map<String, dynamic>>(
+      'users/get_current_account',
+    );
+    if (result != null) {
+      _accountInfo = result;
+      await _secureStorage.write(
+        key: _kAccountInfoKey,
+        value: json.encode(result),
+      );
+    }
+    return result;
+  }
+
+  Future<Map<String, dynamic>?> getSpaceUsage() async {
+    return _apiPost<Map<String, dynamic>>('users/get_space_usage');
+  }
+
+  /// Upload local bytes to Dropbox at [remotePath] (must start with /).
+  Future<CloudFile?> uploadFile(
+    Uint8List data,
+    String remotePath, {
+    String mimeType = 'application/octet-stream',
+  }) async {
+    if (!await _ensureToken()) return null;
+    try {
+      final resp = await _dio.put<Map<String, dynamic>>(
+        '/files/upload',
+        data: data,
+        options: Options(
+          headers: {
+            'Authorization': 'Bearer $_accessToken',
+            'Dropbox-API-Arg': json.encode({'path': remotePath, 'mode': 'add'}),
+          },
+        ),
+      );
+      if (resp.statusCode == 200 && resp.data != null) {
+        final metadata = resp.data!;
+        final name = metadata['name'] as String? ?? remotePath.split('/').last;
+        final parent = remotePath.contains('/')
+            ? remotePath.substring(0, remotePath.lastIndexOf('/'))
+            : '/';
+        return CloudFile(
+          id: (metadata['id'] ?? '').toString(),
+          name: name,
+          isDirectory: false,
+          size: (metadata['size'] as num?)?.toInt() ?? 0,
+          modifiedTime: metadata['server_modified'] != null
+              ? DateTime.tryParse(metadata['server_modified'].toString())
+              : null,
+          mimeType: mimeType,
+          parentPath: parent,
+        );
+      }
+      return null;
+    } catch (e) {
+      debugPrint('Dropbox uploadFile error: $e');
+      return null;
+    }
+  }
+
+  /// Download file bytes from Dropbox at [path]. Returns null on failure.
+  Future<Uint8List?> downloadBytes(String path) async {
+    if (!await _ensureToken()) return null;
+    try {
+      final resp = await _dio.get<List<int>>(
+        '/files/download',
+        options: Options(
+          headers: {
+            'Authorization': 'Bearer $_accessToken',
+            'Dropbox-API-Arg': json.encode({'path': path}),
+          },
+          responseType: ResponseType.bytes,
+        ),
+      );
+      if (resp.statusCode == 200 && resp.data != null) return Uint8List.fromList(resp.data!);
+      return null;
+    } catch (e) {
+      debugPrint('Dropbox downloadBytes error: $e');
+      return null;
+    }
+  }
+
+  // ── Disconnect ───────────────────────────────────────────────────────
+
+  Future<void> disconnect() async {
+    _accessToken = null;
+    _refreshToken = null;
+    _tokenExpiryMs = null;
+    _isConnected = false;
+    _accountInfo = null;
+    await _secureStorage.delete(key: _kAccessTokenKey);
+    await _secureStorage.delete(key: _kRefreshTokenKey);
+    await _secureStorage.delete(key: _kExpiryMsKey);
+  }
+
+  static String _randomHex(int byteCount) {
+    final secureRandom = Random.secure();
+    final bytes = List<int>.generate(
+      byteCount,
+      (_) => secureRandom.nextInt(256),
+    );
+    return bytes.map((b) => b.toRadixString(16).padLeft(2, '0')).join();
+  }
+}

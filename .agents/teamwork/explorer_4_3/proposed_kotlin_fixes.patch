@@ -1,0 +1,97 @@
+--- a/android/app/src/main/kotlin/com/swordfm/swordfm/MainActivity.kt
++++ b/android/app/src/main/kotlin/com/swordfm/swordfm/MainActivity.kt
+@@ -80,13 +80,28 @@
+         fun computeFileSha256(path: String): String? {
+             return try {
+                 val file = java.io.File(path)
+-                if (!file.exists()) return null
+-                val bytes = file.readBytes()
++                if (!file.exists() || !file.isFile || !file.canRead()) return null
+                 val digest = MessageDigest.getInstance("SHA-256")
+-                digest.update(bytes)
++                val buffer = ByteArray(64 * 1024)
++                java.io.FileInputStream(file).use { fis ->
++                    var bytesRead: Int
++                    while (fis.read(buffer).also { bytesRead = it } != -1) {
++                        if (bytesRead > 0) {
++                            digest.update(buffer, 0, bytesRead)
++                        }
++                    }
++                }
+                 digest.digest().joinToString("") { "%02x".format(it) }
++            } catch (e: OutOfMemoryError) {
++                null
++            } catch (e: java.io.IOException) {
++                null
++            } catch (e: SecurityException) {
++                null
+             } catch (e: Exception) {
+                 null
++            } catch (t: Throwable) {
++                null
+             }
+         }
+         
+@@ -522,25 +537,50 @@
+             "getStorageVolumes" -> {
+                 val volumes = mutableListOf<Map<String, Any?>>()
+                 val sm = getSystemService(STORAGE_SERVICE) as? StorageManager
+-                sm?.storageVolumes?.forEach { vol ->
+-                    val path = vol.directory?.absolutePath
+-                    if (!path.isNullOrEmpty()) {
+-                        volumes.add(mapOf(
+-                            "path" to path,
+-                            "label" to vol.getDescription(this),
+-                            "removable" to vol.isRemovable,
+-                        ))
++                try {
++                    sm?.storageVolumes?.forEach { vol ->
++                        val path = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
++                            vol.directory?.absolutePath
++                        } else {
++                            try {
++                                val getPath = vol.javaClass.getMethod("getPath")
++                                getPath.invoke(vol) as? String
++                            } catch (_: Exception) {
++                                if (vol.isPrimary) Environment.getExternalStorageDirectory().absolutePath else null
++                            }
++                        }
++                        if (!path.isNullOrEmpty()) {
++                            volumes.add(mapOf(
++                                "path" to path,
++                                "label" to vol.getDescription(this),
++                                "removable" to vol.isRemovable,
++                            ))
++                        }
+                     }
++                } catch (_: Throwable) {
++                    // Fall back if StorageManager reflection/API fails on older ROMs
+                 }
+-                // Always include the primary emulated volume
+-                if (volumes.isEmpty()) {
++                // Always ensure the primary emulated volume is included
++                if (volumes.none { it["removable"] == false }) {
+                     val dir = Environment.getExternalStorageDirectory()
+-                    if (dir.exists()) {
+-                        volumes.add(mapOf("path" to dir.absolutePath, "label" to "Internal storage", "removable" to false))
++                    if (dir != null && dir.exists()) {
++                        volumes.add(0, mapOf(
++                            "path" to dir.absolutePath,
++                            "label" to "Internal storage",
++                            "removable" to false,
++                        ))
+                     }
+                 }
+                 result.success(volumes)
+             }
++            "getPrimaryStoragePath" -> {
++                try {
++                    val dir = Environment.getExternalStorageDirectory()
++                    result.success(dir.absolutePath)
++                } catch (e: Exception) {
++                    result.error("STORAGE_PATH_ERROR", e.message, null)
++                }
++            }
+             "allFilesAccessGranted" -> {
+                 result.success(allFilesAccessGranted())
+             }

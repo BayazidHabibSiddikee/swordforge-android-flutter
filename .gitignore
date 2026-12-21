@@ -1,0 +1,69 @@
+# Flutter/Dart
+flutter/
+.packages
+.pub-cache/
+.build/
+/.dart_tool/
+/build/
+*.iml
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Android
+android/local.properties
+android/gradle/wrapper/gradle-wrapper.jar
+android/.gradle/
+android/.kotlin/
+android/build/
+
+# iOS
+ios/.Flutter
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Podfile.lock
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Kotlin
+android/app/src/main/kotlin/com/swordfm/swordfm/BuildConfig.kt
+
+# Keystore files - NEVER COMMIT THESE
+*.keystore
+*.jks
+*.p12
+key.properties
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+.flutter-plugins-dependencies
+google-services.json
+android/app/google-services.json
+firebase_local.properties
+
+# Transient build artifacts / media_kit native libs (regenerated on build)
+default-*.jar
+help.txt
+logo/
+
+# Coverage output is generated per-run by `flutter test --coverage`.
+# Committing it produced a misleading 3-week-old 36.7% figure; CI uploads the
+# fresh artifact instead.
+coverage/
+
+# Security
+lib/firebase_options.dart
