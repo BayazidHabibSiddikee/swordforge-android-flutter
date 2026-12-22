@@ -184,7 +184,7 @@ connection (`:109`). Exploitability: **low** — needs physical proximity and OS
 provided (SHA-256, `:170,217`), confidentiality is not.
 
 ### 4. Firebase key in git history — MEDIUM
-Client API key `AIzaSyChW2PHVikd9u0qAcBkj5WFtBmeEZBQ7Ms` (project `swordfm-412e3`) is present in historical
+Client API key `[redacted]` (project `swordfm-412e3`) is present in historical
 commits. **Honest framing:** Firebase client API keys are *designed to be public* and ship inside every
 APK; the genuine risk is **unrestricted use** (quota abuse / billing), not key secrecy. Correct remediation
 is **API-key restriction in Google Cloud Console** (package name + SHA-1), with history purge as hygiene.
